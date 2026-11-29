@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دليل التاجر لثيم ومضات (Wamdat) | AccountTechs Fusion Limited</title>
+  <meta name="description" content="دليل التاجر لإعداد وتخصيص ثيم ومضات (Wamdat) لمتاجر سلة — من نشر AccountTechs Fusion Limited: الإعدادات العامة، عناصر الصفحة الرئيسية، أدوات صفحة المنتج، التنقل على الجوال، ونبض ومضات." />
+  <link rel="icon" type="image/svg+xml" href="../assets/brand/wamdat-mark.svg" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-start">
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-controls="docs-sidebar" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <a class="brand-link" href="#introduction">
+          <img class="brand-logo" src="../assets/brand/wamdat-mark.svg" alt="شعار ومضات" width="32" height="32" />
+          <span class="brand-text">
+            <span class="brand-name">ومضات — Wamdat</span>
+            <span class="brand-sub">دليل التاجر · AccountTechs Fusion Limited</span>
+          </span>
+        </a>
+      </div>
+      <div class="header-end">
+        <span class="badge-release">نشر AccountTechs Fusion Limited</span>
+        <a id="lang-switch" class="lang-switch" href="../en/index.html" data-base-href="../en/index.html" hreflang="en" lang="en" dir="ltr">English</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="فهرس دليل ثيم ومضات">
+      <div class="sidebar-mobile-head">
+        <span class="sidebar-mobile-title">فهرس الدليل</span>
+        <button id="sidebar-close" class="sidebar-close" type="button" aria-label="إغلاق القائمة">×</button>
+      </div>
+      <div class="sidebar-search-wrap">
+        <input id="toc-search" class="sidebar-search" type="search" placeholder="ابحث في الأقسام (مثال: نبض، واتساب، المنتج)..." aria-label="تصفية أقسام الدليل" />
+      </div>
+      <nav class="toc-nav" aria-label="أقسام الدليل">
+        <div class="toc-group-label">البدء والإعداد</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link is-active" href="#introduction" data-keywords="مقدمة ثيم ومضات نظرة عامة ناشر">1. مقدمة عن ثيم ومضات</a></li>
+          <li class="toc-item"><a class="toc-link" href="#installation" data-keywords="تثبيت تفعيل لوحة سلة إعداد أولي">2. التثبيت والإعداد الأولي</a></li>
+          <li class="toc-item"><a class="toc-link" href="#global-settings" data-keywords="إعدادات عامة خيارات الثيم">3. خيارات الثيم العامة</a></li>
+        </ul>
+
+        <div class="toc-group-label">الهوية والهيكل</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#header-navigation" data-keywords="رأس الصفحة هيدر قائمة تنقل مبسط افتراضي">4. رأس الصفحة والتنقل</a></li>
+          <li class="toc-item"><a class="toc-link" href="#footer-settings" data-keywords="تذييل فوتر وضع داكن فاتح روابط">5. إعدادات التذييل</a></li>
+          <li class="toc-item"><a class="toc-link" href="#colors-typography" data-keywords="ألوان خطوط هوية ocean blue تباين">6. الألوان والخطوط</a></li>
+        </ul>
+
+        <div class="toc-group-label">الصفحات والمكونات</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#homepage-components" data-keywords="عناصر الصفحة الرئيسية مكونات 11 سلايدر مدونة ماركات عروض">7. عناصر الصفحة الرئيسية (11)</a></li>
+          <li class="toc-item"><a class="toc-link" href="#product-page" data-keywords="صفحة المنتج معرض صور مستشار السعة فاحص الجهاز bento العلبة">8. أدوات صفحة المنتج</a></li>
+          <li class="toc-item"><a class="toc-link" href="#catalog-filtering" data-keywords="كتالوج تصفية فلاتر بطاقة المنتج شبكة قائمة">9. الكتالوج والتصفية</a></li>
+        </ul>
+
+        <div class="toc-group-label">التفاعل والحملات</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#floating-controls" data-keywords="أزرار عائمة واتساب العودة للأعلى">10. أدوات التحكم العائمة</a></li>
+          <li class="toc-item"><a class="toc-link" href="#mobile-navigation" data-keywords="جوال شريط سفلي تنقل شراء موبايل">11. التنقل والشراء على الجوال</a></li>
+          <li class="toc-item"><a class="toc-link" href="#wamdat-pulse" data-keywords="نبض ومضات pulse إعلانات شريط متحرك جدولة الرياض وجهات">12. نبض ومضات (Wamdat Pulse)</a></li>
+        </ul>
+
+        <div class="toc-group-label">المساعدة والدعم</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#faq" data-keywords="أسئلة شائعة استفسارات">13. الأسئلة الشائعة</a></li>
+          <li class="toc-item"><a class="toc-link" href="#troubleshooting" data-keywords="استكشاف الأخطاء حلول مشاكل">14. استكشاف الأخطاء وإصلاحها</a></li>
+          <li class="toc-item"><a class="toc-link" href="#platform-limitations" data-keywords="قيود المنصة سلة حدود معروفة">15. حدود وقيود معروفة</a></li>
+          <li class="toc-item"><a class="toc-link" href="#support" data-keywords="دعم فني تواصل بريد actechsit accounttechs">16. الدعم والتواصل</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="docs-main">
+      <div class="docs-container">
+
+        <header class="doc-hero">
+          <span class="hero-kicker">دليل التاجر — النسخة العربية (RTL) · من نشر AccountTechs Fusion Limited</span>
+          <h1>دليل إعداد وتخصيص ثيم ومضات (Wamdat)</h1>
+          <p>دليل عملي للتجار لإعداد واجهة متجر <strong>ومضات</strong> على منصة سلة، وتخصيص عناصر الصفحة الرئيسية الـ 11، وتفعيل أدوات عرض المواصفات ومساعدة الاختيار في صفحة المنتج، وإدارة حملات شريط <strong>نبض ومضات</strong> باللغتين العربية والإنجليزية دون الحاجة إلى كتابة كود.</p>
+          <div class="hero-stats">
+            <span class="hero-pill">11 عنصراً للصفحة الرئيسية</span>
+            <span class="hero-pill">عربي RTL + إنجليزي LTR</span>
+            <span class="hero-pill">نبض ومضات (13 نوع وجهة)</span>
+            <span class="hero-pill">4 أدوات مساعدة في صفحة المنتج</span>
+          </div>
+        </header>
+
+        <!-- 1. INTRODUCTION -->
+        <section id="introduction" class="doc-section">
+          <h2>1. مقدمة عن ثيم ومضات</h2>
+          <p><strong>ومضات (Wamdat)</strong> هو ثيم متجر إلكتروني مستقل صممته وتنشره شركة <strong>AccountTechs Fusion Limited</strong> لمتاجر منصة سلة. يعتمد الثيم هوية <strong>Ocean Blue</strong> الواضحة، مع تجربة تصفح عربية أصلية من اليمين إلى اليسار (RTL) وتكافؤ كامل باللغة الإنجليزية (LTR)، ليلائم متاجر الإلكترونيات والأجهزة الذكية والملحقات والكتالوجات المتعددة.</p>
+
+          <div class="callout">
+            <strong>ملاحظة حول النشر والاستقلالية</strong>
+            هذا الدليل من إعداد ونشر <strong>AccountTechs Fusion Limited</strong> بوصفها ناشر ثيم ومضات، وليس وثيقة صادرة عن شركة سلة أو معتمدة منها. جميع الخيارات المشروحة هنا تعكس المزايا المتاحة داخل الثيم وتُدار من لوحة تصميم المتجر في سلة.
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature-card">
+              <h4>11 عنصراً قابلاً للترتيب في الرئيسية</h4>
+              <p>معارض صور محسّنة، صور مع نصوص، روابط سريعة، منتجات مميزة بتبويبات، عرض خاص مع منتجات، منتج مميز مع منتجات، منتجات متحركة بخلفية، صور مربعة، الماركات التجارية، آراء عملاء مخصصة، والمدونة.</p>
+            </div>
+            <div class="feature-card">
+              <h4>4 أدوات اختيارية في صفحة المنتج</h4>
+              <p>مستشار السعة والإصدارات الذكي، فاحص توافق جهازي للملحقات، بطاقات أبرز المواصفات (Bento)، وقائمة محتويات العلبة مع معرض صور ثابت الأبعاد.</p>
+            </div>
+            <div class="feature-card">
+              <h4>نظام إعلانات نبض ومضات المدمج</h4>
+              <p>إدارة حتى 10 حملات في شريط علوي مرن مع 13 نوع وجهة، جدولة بتوقيت الرياض، نافذة «كل الإعلانات»، تفاصيل الإعلانات الطويلة، ومنتقي المنتجات المتعددة.</p>
+            </div>
+            <div class="feature-card">
+              <h4>تنقل مريح على الجوال وأدوات عائمة منضبطة</h4>
+              <p>شريط تنقل سفلي من 5 محاور على الجوال، مع زر واتساب عائم وزر عودة للأعلى يراعيان أزرار الشراء والشريط المثبّت والنوافذ المنبثقة تلقائياً.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. INSTALLATION -->
+        <section id="installation" class="doc-section">
+          <h2>2. التثبيت والإعداد الأولي</h2>
+          <p>بعد تفعيل ثيم <strong>ومضات</strong> في متجرك على سلة، اتبع هذه الخطوات لتهيئة الواجهة بشكل مرتب:</p>
+          <ol>
+            <li>من لوحة تحكم التاجر في سلة، افتح <strong>تصميم المتجر &larr; الثيمات</strong> وفعّل ثيم <strong>ومضات</strong>.</li>
+            <li>اضغط <strong>تخصيص</strong>، ثم اختر اللون الأساسي لمتجرك والخط المناسب من <strong>خيارات التصميم</strong>.</li>
+            <li>من <strong>خيارات الثيم</strong>، اختر تخطيط رأس الصفحة المناسب (المبسّط افتراضياً أو الافتراضي بشريط علوي)، واختر وضع التذييل (داكن أو فاتح).</li>
+            <li>اضبط شكل بطاقة المنتج (عمودي أو أفقي) ونسبة صورة البطاقة بما يتوافق مع صور منتجاتك.</li>
+            <li>من <strong>عناصر الصفحة الرئيسية</strong>، أضف العناصر التي يحتاجها متجرك ورتّبها واربطها بتصنيفاتك ومنتجاتك ومقالاتك.</li>
+            <li>فعّل اختيارياً أدوات صفحة المنتج، وزر الواتساب العائم، ونبض ومضات، ثم اضغط <strong>حفظ</strong> وراجع متجرك على الجوال وسطح المكتب باللغتين العربية والإنجليزية.</li>
+          </ol>
+
+          <div class="callout callout-tip">
+            <strong>نصيحة قبل النشر للعملاء</strong>
+            إذا كانت صور منتجاتك بمقاسات مختلفة، اختر نسبة صورة ثابتة مثل <strong>مربعة (1:1)</strong> أو <strong>أفقية (4:3)</strong> من إعداد «شكل صورة بطاقة المنتج» لتحافظ على صفوف متساوية ومنظمة.
+          </div>
+        </section>
+
+        <!-- 3. GLOBAL SETTINGS -->
+        <section id="global-settings" class="doc-section">
+          <h2>3. خيارات الثيم العامة</h2>
+          <p>تجد جميع خيارات الثيم داخل محرر تصميم سلة تحت <strong>خيارات الثيم</strong>. يوضّح الجدول التالي أهم الخيارات العامة (أما إعدادات شريط الإعلانات «نبض ومضات» فمفصّلة في القسم 12):</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>اسم الخيار في لوحة سلة</th>
+                  <th>الحالة الافتراضية</th>
+                  <th>ما يفعله في متجرك</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>تخطيط رأس الصفحة</td><td>المبسّط</td><td>يبدّل بين الرأس المبسّط (شعار متوازن وقائمة منسدلة) والرأس الافتراضي (شريط علوي وقائمة أفقية كاملة).</td></tr>
+                <tr><td>عرض القائمة الرئيسية في سطر واحد مع «المزيد»</td><td>مفعّل</td><td>يجمع الروابط الإضافية تلقائياً في قائمة منسدلة باسم «المزيد» عند استخدام الرأس الافتراضي.</td></tr>
+                <tr><td>عرض معلومات المتجر أسفل الشريط الرئيسي</td><td>معطّل</td><td>يعرض اسم المتجر ونبذته ووسائل التواصل أسفل الشعار (في الرأس المبسّط فقط)، مع خيار قصره على الصفحة الرئيسية فقط.</td></tr>
+                <tr><td>تثبيت القائمة الرئيسية عند التمرير</td><td>معطّل</td><td>يبقي شريط التنقل مثبتاً أعلى الشاشة أثناء التمرير.</td></tr>
+                <tr><td>شريط علوي داكن / روابط الصفحات الهامة</td><td>مفعّلان</td><td>يتحكمان في مظهر الشريط العلوي وإظهار روابط المدونة والصفحات التعريفية.</td></tr>
+                <tr><td>واجهة وميض الافتتاحية أعلى الرئيسية</td><td>مفعّل</td><td>تعرض مساحة افتتاحية باسم متجرك ووصفه وصور أحدث المنتجات والتصنيفات تلقائياً من بيانات المتجر.</td></tr>
+                <tr><td>شكل بطاقة المنتج ونسبة الصورة</td><td>عمودي / حسب الصورة</td><td>تحديد العرض العمودي أو الأفقي ونسبة الصورة (تلقائي، مربعة 1:1، أفقية 4:3، طولية 3:4).</td></tr>
+                <tr><td>عرض «زر الكل» في الصفحة الرئيسية</td><td>معطّل</td><td>يُظهر رابط «عرض الكل» في الأقسام الداعمة مثل الماركات التجارية.</td></tr>
+                <tr><td>الوضع الداكن للتذييل</td><td>مفعّل</td><td>يبدّل بين التذييل الداكن والفاتح.</td></tr>
+                <tr><td>إشعار الإضافة للسلة المحسّن</td><td>مفعّل</td><td>يعرض تنبيهاً فورياً واضحاً عند إضافة أي منتج إلى السلة.</td></tr>
+                <tr><td>زر «أعلمني عند التوفر» في البطاقة</td><td>مفعّل</td><td>يُظهر زر تنبيه التوفر مباشرة على بطاقات المنتجات النافدة.</td></tr>
+                <tr><td>مسار التنقل في القوائم وصفحة المنتج</td><td>مفعّلان</td><td>يُظهر مسار التنقل (Breadcrumbs) لتسهيل الرجوع للتصنيفات.</td></tr>
+                <tr><td>تثبيت زر الإضافة والكمية بالجوال</td><td>مفعّل</td><td>يثبت شريط الشراء السريع أسفل شاشة الجوال عند التمرير في صفحة المنتج.</td></tr>
+                <tr><td>عرض خيارات المنتج في لوحة قابلة للطي</td><td>مفعّل</td><td>يلخّص الخيارات الكثيرة (3 خيارات فأكثر)، بينما تُعرض المنتجات ذات الخيارين أو أقل مفتوحة دائماً.</td></tr>
+                <tr><td>طريقة عرض وتكبير صور معرض المنتج</td><td>إظهار كامل / تكبير معطّل</td><td>يعرض صورة المنتج كاملة دون قص أو يملأ الإطار، مع خيار تفعيل التكبير.</td></tr>
+                <tr><td>زر العودة إلى الأعلى / زر الواتساب العائم</td><td>العودة مفعّل / واتساب معطّل</td><td>أدوات وصول سريعة لا تتداخل مع أزرار الشراء أو الشريط السفلي للجوال.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: معرّفات الإعدادات العامة</summary>
+            <div class="tech-ref-body">
+              <p>المعرّفات البرمجية المقابلة للإعدادات أعلاه في ملف تعريف الثيم:</p>
+              <p><code>header_layout</code>، <code>enable_more_menu</code>، <code>header_show_store_info</code>، <code>header_store_info_home_only</code>، <code>header_is_sticky</code>، <code>topnav_is_dark</code>، <code>important_links</code>، <code>wameed_home_intro</code>، <code>product_card_layout</code>، <code>product_card_img_ratio</code>، <code>squar_photo_bg_image_size</code>، <code>vertical_fixed_products</code>، <code>is_more_button_enabled</code>، <code>footer_is_dark</code>، <code>enable_add_product_toast</code>، <code>notify_when_available_in_card</code>، <code>product_index_show_breadcrumbs</code>، <code>product_show_breadcrumbs</code>، <code>sticky_add_to_cart</code>، <code>product_options_collapsible</code>، <code>show_tags</code>، <code>slider_background_size</code>، <code>imageZoom</code>، <code>enable_back_to_top</code>، <code>enable_floating_whatsapp</code>.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- 4. HEADER & NAVIGATION -->
+        <section id="header-navigation" class="doc-section">
+          <h2>4. رأس الصفحة والتنقل</h2>
+          <p>يوفر ومضات خيارين لرأس الصفحة لتختار الأنسب لحجم متجرك وعدد تصنيفاته:</p>
+          <ul>
+            <li><strong>الرأس المبسّط (الافتراضي):</strong> واجهة نظيفة تجمع الشعار وزر القائمة والبحث والحساب والسلة في شريط واحد متوازن، مع إمكانية إظهار بطاقة معلومات المتجر وروابط التواصل أسفل الشعار وقصرها على الصفحة الرئيسية.</li>
+            <li><strong>الرأس الافتراضي:</strong> يضيف شريطاً علوياً لروابط الصفحات الهامة وتبديل اللغة والعملة والفروع، مع قائمة أفقية كاملة تدعم القوائم المتشعبة وصور التصنيفات.</li>
+            <li><strong>قائمة «المزيد» التلقائية:</strong> تحافظ على القائمة الأفقية في سطر واحد منظم وتنقل الروابط الزائدة تلقائياً إلى قائمة «المزيد».</li>
+            <li><strong>الواجهة الافتتاحية أعلى الرئيسية:</strong> تعرض تلقائياً اسم متجرك ووصفه وصور أحدث المنتجات والتصنيفات مباشرة من بيانات متجرك دون إعادة إدخال.</li>
+          </ul>
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: مفاتيح إعدادات رأس الصفحة</summary>
+            <div class="tech-ref-body">
+              <code>header_layout</code> (<code>lite</code> | <code>default</code>)، <code>enable_more_menu</code>، <code>header_show_store_info</code>، <code>header_store_info_home_only</code>، <code>header_is_sticky</code>، <code>topnav_is_dark</code>، <code>important_links</code>، <code>wameed_home_intro</code>.
+            </div>
+          </details>
+        </section>
+
+        <!-- 5. FOOTER SETTINGS -->
+        <section id="footer-settings" class="doc-section">
+          <h2>5. إعدادات التذييل</h2>
+          <p>ينظّم التذييل هوية المتجر وروابطه الأساسية بطريقة واضحة على الجوال وسطح المكتب، مع إمكانية التبديل بين وضعين من خيار <strong>الوضع الداكن</strong> في قسم خيارات أسفل الصفحة:</p>
+          <ul>
+            <li><strong>الوضع الداكن (الافتراضي):</strong> خلفية داكنة متناسقة مع هوية Ocean Blue وتباين واضح للنصوص والروابط.</li>
+            <li><strong>الوضع الفاتح:</strong> سطح فاتح هادئ للمتاجر التي تفضل استمرار الخلفية الفاتحة حتى نهاية الصفحة.</li>
+          </ul>
+          <p>تظهر في التذييل تلقائياً البيانات التي أدخلتها في إعدادات متجرك بسلة: الشعار، النبذة، الروابط الهامة، حسابات التواصل الاجتماعي، روابط تطبيقات المتجر، وسائل الدفع المفعّلة، والرقم الضريبي أو بيانات التوثيق عند توفرها.</p>
+        </section>
+
+        <!-- 6. COLORS & TYPOGRAPHY -->
+        <section id="colors-typography" class="doc-section">
+          <h2>6. الألوان والخطوط</h2>
+          <p>يأتي ومضات بلوحة ألوان <strong>Ocean Blue</strong> الواضحة والمتوازنة، مع احترام كامل للون الأساسي والخط اللذين تختارهما من إعدادات تصميم متجرك في سلة.</p>
+
+          <div class="swatch-grid">
+            <div class="swatch-card"><div class="swatch-chip" style="background:#03045e;"></div><div class="swatch-meta"><strong>Ocean Deep</strong><code>#03045e</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#0277b6;"></div><div class="swatch-meta"><strong>Ocean Blue</strong><code>#0277b6</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#48cbe4;"></div><div class="swatch-meta"><strong>Ocean Cyan</strong><code>#48cbe4</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#cbf0f8;"></div><div class="swatch-meta"><strong>Ocean Mist</strong><code>#cbf0f8</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#0f1929;"></div><div class="swatch-meta"><strong>Obsidian Slate</strong><code>#0f1929</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#f3f9fc;"></div><div class="swatch-meta"><strong>Surface Alt</strong><code>#f3f9fc</code></div></div>
+          </div>
+
+          <ul>
+            <li><strong>لون متجرك الأساسي:</strong> يتحدث لون الأزرار التفاعلية والعناصر النشطة تلقائياً وفق اللون الذي تحدده في لوحة سلة مع الحفاظ على وضوح النصوص والحدود.</li>
+            <li><strong>دعم العربية والإنجليزية:</strong> ينعكس التخطيط والأيقونات والمسافات بسلاسة بين العربية (RTL) والإنجليزية (LTR).</li>
+          </ul>
+        </section>
+
+        <!-- 7. ALL 11 HOMEPAGE COMPONENTS -->
+        <section id="homepage-components" class="doc-section">
+          <h2>7. عناصر الصفحة الرئيسية (11 عنصراً)</h2>
+          <p>يمكنك إضافة وإعادة ترتيب حتى <strong>11 نوعاً من عناصر الصفحة الرئيسية</strong> مباشرة من محرر الصفحة الرئيسية في سلة. تعرض البطاقات التالية وظيفة كل عنصر وكيفية الاستفادة منه في متجرك:</p>
+
+          <div class="component-list">
+            <!-- 1 -->
+            <article class="component-card" id="comp-enhanced-slider">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-enhanced-slider.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-enhanced-slider.jpg" alt="معاينة عنصر صور متحركة محسنة" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>1. صور متحركة (محسنة)</h3></div>
+                <p>معرض رئيسي عريض لعرض الحملات البارزة أو المنتجات الرئيسية مع عنوان، وصف، زر إجراء، وطبقة تعتيم اختيارية ودعم فيديو خلفية.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عرض داخل حاوية أو بعرض الشاشة، تفعيل التنقل التلقائي، وإضافة شرائح (صورة إلزامية، فيديو اختياري، عنوان، وصف، نص الزر، والرابط).</li>
+                  <li><strong>نصيحة للصور:</strong> مناسب لصور المنتجات والخلفيات العريضة، ويُفضّل تجنّب الصور التي تحمل نصوصاً مطبوعة على الحواف.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="component-card" id="comp-photos-slider-with-text">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-photos-slider-with-text.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-photos-slider-with-text.jpg" alt="معاينة عنصر صور متحركة مع نصوص" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>2. صور متحركة مع نصوص</h3></div>
+                <p>بطاقات بصرية مزدوجة تعرض صورة أو فيديو مع بطاقة نصية عالية التباين وزر انتقال مباشر، وتتوقف تلقائياً عند تفاعل الزائر.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عرض داخل حاوية، تشغيل تلقائي، وقائمة الشرائح (صورة، فيديو اختياري، عنوان، وصف، نص الزر، الرابط، وخيار إلغاء التعتيم).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="component-card" id="comp-main-links">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-main-links.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-main-links.jpg" alt="معاينة عنصر روابط سريعة" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>3. روابط سريعة</h3></div>
+                <p>شريط اختصارات أفقي يتيح للزائر الانتقال السريع إلى التصنيفات أو الروابط المخصصة بصورها أو أيقوناتها، مع إمكانية دمجه بصرياً مع المعرض الذي يسبقه.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عنوان القسم، الدمج مع العنصر العلوي، إظهار أسهم التحرك، استخدام تصنيفات المتجر وصورها تلقائياً، أو إضافة روابط مخصصة بأيقونة أو صورة.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="component-card" id="comp-featured-products">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products.jpg" alt="معاينة عنصر منتجات مميزة" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>4. منتجات مميزة</h3></div>
+                <p>شبكة منتجات منظمة عبر تبويب واحد أو عدة تبويبات تفاعلية (مثل: أحدث المنتجات، الأكثر مبيعاً، الأعلى تقييماً، تصنيف محدد، وسم، أو منتجات مختارة) حتى 10 منتجات لكل تبويب.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> إضافة تبويبات متعددة وتحديد اسم كل تبويب ومصدر منتجاته، مع الالتزام بإعداد شكل بطاقة المنتج (عمودي أو أفقي).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="component-card" id="comp-featured-products-special-offer">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products-special-offer.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products-special-offer.jpg" alt="بطاقة العرض الخاص للمنتج التجريبي 921015748 مع خصم توضيحي 20%." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>5. عرض خاص + منتجات</h3></div>
+                <p>يعرض منتجاً رئيسياً مختاراً في حالة تخفيض فعلية بجانب مجموعة مختارة من المنتجات. تستخدم المعاينة المنتج 921015748: سعر 2,319 ر.س بدلاً من 2,899 ر.س (خصم 20%).</p><p><em>لقطة نظيفة لبطاقة الهاتف التجريبية المختار فقط. قيمة الخصم 20% بيانات معاينة توضيحية وليست عرضاً مباشراً؛ استُبعدت صور المنتجات المجاورة.</em></p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عنوان القسم (إلزامي)، اختيار المنتج المخفّض البارز، وتبويبات المنتجات المساندة.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="component-card" id="comp-featured-products-special-product">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products-special-product.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products-special-product.jpg" alt="معاينة عنصر منتج مميز مع منتجات" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>6. منتج مميز + منتجات</h3></div>
+                <p>يعرض عموداً أو عمودين جنباً إلى جنب دون تبديل تبويبات، حيث يتصدر كل عمود منتج بارز ببطاقة كبيرة وإلى جواره 3 بطاقات أفقية مدمجة.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عنوان كل مجموعة، مصدر المنتجات، والمنتج المميز (وعند تركه فارغاً يُبرز الثيم أول منتج من المصدر تلقائياً).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 7 -->
+            <article class="component-card" id="comp-slider-products-with-header">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-slider-products-with-header.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-slider-products-with-header.jpg" alt="لقطة مترجمة لمكوّن المنتجات المتحركة تعرض العنوان والوصف الحاليين ورابط «عرض الكل»." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>7. منتجات متحركة مع خلفية</h3></div>
+                <p>صف منتجات متحرك مع صورة خلفية اختيارية وعنوان وصفي ورابط «عرض الكل» مترجم عند ضبطه.</p><p><em>أظهر DOM الفعلي «عرض الكل» في AR، ونقل النقر إلى تصنيف المتجر بمسار <code>/ar/</code>. تقتصر الصورة على العنوان والوصف ورابط المكوّن الفعليين.</em></p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> صورة الخلفية (المقاس الموصى به 1233×500 بكسل)، العنوان، الوصف، اختيار المنتجات، ورابط اختياري لزر «عرض الكل» (تركه فارغاً يخفي الزر).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 8 -->
+            <article class="component-card" id="comp-enhanced-square-banners">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-enhanced-square-banners.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-enhanced-square-banners.jpg" alt="معاينة عنصر صور مربعة محسنة" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>8. صور مربعة (محسنة)</h3></div>
+                <p>شبكة بنرات ترويجية متوازنة تدعم حتى 5 بطاقات مع عنوان ونص مختصر ورابط مباشر لكل بطاقة.</p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> إضافة البنرات (صورة إلزامية، رابط، عنوان، وصف). يُفضّل إبقاء العنصر الأساسي في منتصف الصورة لضمان ملاءمة القص المتجاوب.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 9 -->
+            <article class="component-card" id="comp-brands">
+              <div class="component-media"><picture><source srcset="../assets/components/wamdat-brands.webp" type="image/webp" /><img src="../assets/components/wamdat-brands.jpg" alt="ثمانية شعارات علامات تجارية أصلية مكبّرة على خلفية نظيفة؛ دون محاكاة واجهة متجر." width="960" height="600" loading="lazy" /></picture></div>
+              <div class="component-body">
+                <div class="component-head"><h3>9. الماركات التجارية</h3></div>
+                <p>شبكة علامات متكيفة تعرض خمسة أعمدة متساوية حتى 5 علامات، وتتحول تلقائياً إلى شبكة مميزة من 4 أعمدة وبطاقات إبراز طويلة عند اختيار أكثر من 5 علامات.</p><p><em>عُرضت الشعارات الثمانية الأصلية المملوكة للناشر بمقاس أوضح. الأسماء العربية جزء من ملفات العلامات نفسها، ولم تتم إضافة واجهة متجر مصطنعة.</em></p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> عنوان القسم (اختياري) واختيار الماركات التجارية المسجلة في متجرك، مع التحكم في رابط «عرض الكل» من خيارات الثيم العامة.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="component-card" id="comp-custom-testimonials">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-custom-testimonials.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-custom-testimonials.jpg" alt="معاينة توضيحية لعنصر آراء عملاء مخصصة" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>10. آراء عملاء مخصصة</h3></div>
+                <p>شريط تفاعلي لعرض تقييمات العملاء المختارة مع تقييم النجوم وأسهم التنقل ومؤشر الترتيب. <em>(المعاينة أعلاه تستخدم نصاً وهوية تجريبية توضيحية فقط.)</em></p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> لكل تقييم يمكنك إدخال اسم العميل، صورة رمزية، عدد النجوم (افتراضياً 5)، ونص التقييم.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 11 -->
+            <article class="component-card" id="comp-blog">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-blog.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-blog.jpg" alt="لقطة نظيفة من المعاينة المحلية لمكوّن المدونة مع أغلفة المقالات التجريبية المحددة." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>11. المدونة</h3></div>
+                <p>يعرض مقالات المتجر المحددة مع صورة الغلاف والعنوان والنبذة وتاريخ النشر والكاتب، فوق لون خلفية قابل للتخصيص. تتوفر الآن أغلفة موثقة بنسبة 16:9 للمقالات التجريبية الثلاثة.</p><p><em>لقطة فعلية من المعاينة المحلية للمقالات الثلاث المحددة بعد تحميل أغلفتها. عناوين المقالات وأغلفتها محتوى تجريبي للمتجر.</em></p>
+                <ul class="component-fields">
+                  <li><strong>خيارات التاجر:</strong> العنوان، الوصف الفرعي، لون الخلفية، واختيار مقالات المدونة.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: مسارات ومعرّفات العناصر الـ 11 (UUID)</summary>
+            <div class="tech-ref-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>#</th><th>اسم العنصر</th><th>المسار التقني</th><th>المعرّف الفريد (UUID)</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>صور متحركة (محسنة)</td><td><code>home.enhanced-slider</code></td><td><code>186b3f4f-25cf-4d3c-abca-cef7eed6f0ab</code></td></tr>
+                    <tr><td>2</td><td>صور متحركة مع نصوص</td><td><code>home.photos-slider-with-text</code></td><td><code>7b65ae0b-e4d0-49d0-b723-7bf3547d5deb</code></td></tr>
+                    <tr><td>3</td><td>روابط سريعة</td><td><code>home.main-links</code></td><td><code>2b1b130b-5b37-422a-9683-e0fd367460c0</code></td></tr>
+                    <tr><td>4</td><td>منتجات مميزة</td><td><code>home.featured-products</code></td><td><code>6a73e723-1357-43a3-ac70-de94a15280ef</code></td></tr>
+                    <tr><td>5</td><td>عرض خاص + منتجات</td><td><code>home.featured-products-special-offer</code></td><td><code>5534e3c8-4c3c-480c-b547-d2f74d50f39e</code></td></tr>
+                    <tr><td>6</td><td>منتج مميز + منتجات</td><td><code>home.featured-products-special-product</code></td><td><code>88cd8243-20fb-43df-be65-6a8bee601ea8</code></td></tr>
+                    <tr><td>7</td><td>منتجات متحركة مع خلفية</td><td><code>home.slider-products-with-header</code></td><td><code>9a758d20-2ce4-4782-91fe-c04466464588</code></td></tr>
+                    <tr><td>8</td><td>صور مربعة (محسنة)</td><td><code>home.enhanced-square-banners</code></td><td><code>b89edc4a-ce0b-468f-8323-2da48147bb32</code></td></tr>
+                    <tr><td>9</td><td>الماركات التجارية</td><td><code>home.brands</code></td><td><code>25f6cf26-a53f-4954-9b32-739b311b32c7</code></td></tr>
+                    <tr><td>10</td><td>آراء عملاء مخصصة</td><td><code>home.custom-testimonials</code></td><td><code>541cc423-90c7-4230-8a33-a0342cfde4ad</code></td></tr>
+                    <tr><td>11</td><td>المدونة</td><td><code>home.blog</code></td><td><code>f3372a16-2ec0-4345-b03f-867f443f628e</code></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- 8. PRODUCT PAGE -->
+        <section id="product-page" class="doc-section">
+          <h2>8. أدوات صفحة المنتج</h2>
+          <p>تهدف صفحة المنتج في ومضات إلى إبقاء السعر والخيارات وأزرار الشراء واضحة ومستقرة دون قفز مفاجئ أثناء تحميل الصور، كما تتيح لك <strong>4 أدوات مساعدة اختيارية</strong> (معطّلة افتراضياً وتفعّلها حسب طبيعة منتجاتك):</p>
+
+          <h3>أولاً: معرض الصور وخيارات الشراء</h3>
+          <ul>
+            <li><strong>استقرار معرض الصور:</strong> يحافظ إطار المعرض على نسبة ثابتة (4:3) ويُظهر الصورة كاملة افتراضياً دون قص، مع إمكانية تفعيل تكبير الصور.</li>
+            <li><strong>خيارات المنتج القابلة للطي:</strong> عند تفعيلها تختصر المنتجات التي تحتوي 3 خيارات فأكثر في صف قابل للفتح؛ أما المنتجات ذات الخيارين أو أقل فتبقى مفتوحة دائماً لتسريع الاختيار.</li>
+            <li><strong>شريط الشراء المثبّت للجوال:</strong> يبقي أزرار الكمية والإضافة للسلة في متناول اليد أثناء التمرير.</li>
+          </ul>
+
+          <h3>ثانياً: مستشار السعة والإصدارات الذكي</h3>
+          <p>عند تفعيله لمنتجات تحتوي على خيارات سعة تخزين أو ذاكرة (RAM)، يعرض بطاقة إرشادية واضحة توضّح ملاءمة السعة المختارة وتُسهّل مقارنة الخيارات وأسعارها دون تعديل على السعر أو المخزون أو السلة. يمكنك أيضاً كتابة نص إرشادي مخصص لكل سعة (128GB، 256GB، 512GB، 1TB) أو الاعتماد على النص الافتراضي المدمج.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-smart-advisor-ar.jpg" alt="مستشار السعة والإصدارات الذكي مع تحديد خيار 512 جيجابايت للمنتج التجريبي 243507690" width="548" height="152" loading="lazy" /><figcaption>لقطة للمعاينة المحلية بعد اختيار 512 جيجابايت والأسود السبجي؛ لم يُستخدم زر السلة.</figcaption></figure>
+
+          <h3>ثالثاً: فاحص توافق جهازي (للملحقات)</h3>
+          <p>أداة مخصصة لمتاجر الحافظات والملحقات التي تتضمن خيار «موديل الجهاز». يختار العميل موديل جهازه للتحقق من توفر خيار مطابق له، ويمكنه الانتقال مباشرة إلى خيار الموديل أو حفظ جهازه في متصفحه للزيارات التالية مع زر واضح لتغيير الجهاز أو مسحه في أي وقت.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-device-checker-ar.jpg" alt="فاحص توافق جهازي مع تحديد iPhone 16 Pro Max على المنتج التجريبي 1976224050" width="457" height="135" loading="lazy" /><figcaption>تم تحديد الطراز في المسودة المحلية. لم يُضغط زر «حفظ جهازي»، لذا لا تثبت اللقطة نتيجة توافق محفوظة.</figcaption></figure>
+
+          <h3>رابعاً: بطاقات أبرز المواصفات التقنية (Bento)</h3>
+          <p>تعرض حتى 4 بطاقات لأهم المواصفات المتوفرة للمنتج بشكل سريع القراءة دون تكرار جدول المواصفات الكامل. يمكنك اختيار الحد الأقصى للبطاقات (2 إلى 4) وأولوية الترتيب (متوازن، الأداء، أو التنقل والبطارية).</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-bento-specs-ar.jpg" alt="بطاقات Bento من ومضات على المنتج التجريبي 1483260139" width="598" height="172" loading="lazy" /><figcaption>جذر مكوّن ومضات الفعلي مع أربع بطاقات مواصفات.</figcaption></figure>
+
+          <h3>خامساً: قائمة ماذا يوجد في العلبة؟</h3>
+          <p>تعرض محتويات العلبة المؤكدة من حقول المنتج المخصصة. وفي حال عدم توفر بيانات مخصصة للمنتج، يمكنك تفعيل <strong>القوالب الإرشادية حسب التصنيف</strong> (للهواتف واللوحيات، الحواسيب، أو الملحقات) فتظهر القائمة بعنوان «محتويات العلبة المعتادة» مرفقة بتنبيه واضح للعميل لمراجعة وصف المنتج.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-in-the-box-ar.jpg" alt="قائمة محتويات العلبة من ومضات على المنتج التجريبي 1483260139" width="598" height="183" loading="lazy" /><figcaption>جذر قائمة ومضات الفعلي مع أربعة عناصر لمحتويات العلبة.</figcaption></figure>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>مثال نص قالب إرشادي لمحتويات العلبة (الهواتف واللوحيات)</span>
+              <button class="copy-btn" type="button">نسخ</button>
+            </div>
+            <pre><code>الهاتف، كيبل USB-C، دبوس الشريحة، دليل البدء السريع، غير مشمول: رأس الشاحن</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: معرّفات إعدادات أدوات صفحة المنتج</summary>
+            <div class="tech-ref-body">
+              <ul>
+                <li>مستشار السعة: <code>enable_smart_variant_advisor</code>، <code>smart_advisor_note_128gb</code>، <code>smart_advisor_note_256gb</code>، <code>smart_advisor_note_512gb</code>، <code>smart_advisor_note_1tb</code>.</li>
+                <li>فاحص جهازي: <code>enable_my_device_checker</code>، <code>my_device_allow_persist</code>.</li>
+                <li>أبرز المواصفات: <code>enable_bento_spec_highlights</code>، <code>bento_max_cards</code> (2–4)، <code>bento_display_priority</code> (<code>balanced</code> | <code>performance</code> | <code>portability</code>).</li>
+                <li>قائمة العلبة: <code>enable_in_the_box_checklist</code>، <code>in_the_box_max_items</code> (4–6)، <code>in_the_box_enable_category_guidance</code>، <code>in_the_box_template_phones</code>، <code>in_the_box_template_laptops</code>، <code>in_the_box_template_accessories</code>.</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <!-- 9. CATALOG & FILTERING -->
+        <section id="catalog-filtering" class="doc-section">
+          <h2>9. الكتالوج والتصفية</h2>
+          <p>تمنح صفحات التصنيفات والبحث والماركات التجارية مرونة عملية في عرض المنتجات وتصفيتها:</p>
+          <ul>
+            <li><strong>التخطيط الافتراضي ونسبة الصور:</strong> تحدد العرض الافتراضي (عمودي أو أفقي) ونسبة الصورة الموحدة من خيارات الثيم العامة.</li>
+            <li><strong>حرية الزائر بين الشبكة والقائمة:</strong> يمكن للمتسوق التبديل بين العرض الشبكي وعرض القائمة في أي وقت مع تذكّر اختياره في متصفحه.</li>
+            <li><strong>فلاتر سلة والفرز:</strong> تظهر لوحة التصفية تلقائياً عند تفعيل الفلاتر في إعدادات متجرك، إلى جانب خيارات الفرز ومسار التنقل.</li>
+            <li><strong>تنبيهات الإضافة والتوفر:</strong> يدعم الكتالوج إشعار الإضافة المحسّن للسلة وزر «أعلمني عند التوفر» مباشرة على بطاقات المنتجات النافدة.</li>
+          </ul>
+        </section>
+
+        <!-- 10. FLOATING CONTROLS -->
+        <section id="floating-controls" class="doc-section">
+          <h2>10. أدوات التحكم العائمة</h2>
+          <p>يتحكم ومضات في <strong>زر الواتساب العائم</strong> و<strong>زر العودة إلى الأعلى</strong> ضمن منظومة موحدة تحترم اتجاه اللغة وتتجنب تغطية أزرار الشراء أو القوائم:</p>
+          <ul>
+            <li><strong>زر الواتساب العائم:</strong> فعّله من خيارات الثيم وأدخل رقم الواتساب بالصيغة الدولية (مثل <code>+9665XXXXXXXX</code>). إذا تركت الحقل فارغاً يستخدم الثيم رقم واتساب متجرك المسجل في سلة إن كان بصيغة دولية صالحة، وإلا يُخفي الزر تلقائياً.</li>
+            <li><strong>منع التكرار:</strong> إذا كان لديك تطبيق واتساب خارجي يضيف زراً عائماً، يُخفي الثيم زره تلقائياً حتى لا يظهر زران في الصفحة.</li>
+            <li><strong>رسالة ترحيب مبدئية:</strong> يمكنك إضافة نص ترحيبي اختياري (حتى 240 حرفاً) يظهر جاهزاً عند فتح المحادثة.</li>
+            <li><strong>حماية أزرار الشراء:</strong> ترتفع الأزرار العائمة تلقائياً فوق الشريط السفلي للجوال وشريط الشراء المثبّت، وتختفي عند فتح النوافذ المنبثقة أو القوائم الجانبية أو لوحة مفاتيح الجوال.</li>
+          </ul>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>مثال للصيغة الدولية المقبولة لرقم الواتساب</span>
+              <button class="copy-btn" type="button">نسخ</button>
+            </div>
+            <pre><code>+966500000000
+# أو بدون علامة +
+966500000000</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: معرّفات الأدوات العائمة</summary>
+            <div class="tech-ref-body">
+              <code>enable_floating_whatsapp</code>، <code>floating_whatsapp_number</code> (صيغة E.164)، <code>floating_whatsapp_message</code> (حد أقصى 240 حرفاً)، <code>enable_back_to_top</code>.
+            </div>
+          </details>
+        </section>
+
+        <!-- 11. MOBILE NAVIGATION -->
+        <section id="mobile-navigation" class="doc-section">
+          <h2>11. التنقل والشراء على الجوال</h2>
+          <p>على شاشات الجوال، يعرض ومضات شريط تنقل سفلياً ثابتاً من <strong>5 محاور أساسية</strong> لسهولة التصفح بيد واحدة، مع ترتيب واضح لأزرار اختيار المواصفات والكمية والإضافة للسلة والشراء السريع:</p>
+          <ol>
+            <li><strong>الرئيسية:</strong> رجوع مباشر إلى الصفحة الرئيسية.</li>
+            <li><strong>القائمة الرئيسية / التصنيفات:</strong> فتح قائمة الأقسام والتصنيفات المتشعبة.</li>
+            <li><strong>بحث:</strong> فتح نافذة البحث الفوري عن المنتجات.</li>
+            <li><strong>السلة:</strong> الانتقال إلى السلة مع عدّاد حي لعدد المنتجات.</li>
+            <li><strong>حسابي:</strong> فتح ورقة الحساب وإدارة الطلبات وروابط الصفحات الهامة.</li>
+          </ol>
+
+          <figure class="doc-figure doc-figure-mobile">
+            <picture>
+              <source srcset="../assets/screenshots/mobile-nav-pdp-ar.webp" type="image/webp" />
+              <img src="../assets/screenshots/mobile-nav-pdp-ar.jpg" alt="لقطة شاشة للتنقل السفلي وأزرار الشراء على الجوال باللغة العربية" loading="lazy" />
+            </picture>
+            <figcaption><strong>تجربة الجوال (390 بكسل):</strong> وضوح السعر وخيار السعة وأزرار «أضف إلى السلة» و«اشترِ الآن»، مع ظهور زر الواتساب العائم فوق الشريط السفلي ذي المحاور الخمسة دون تغطية أي زر شراء.</figcaption>
+          </figure>
+        </section>
+
+        <!-- 12. WAMDAT PULSE -->
+        <section id="wamdat-pulse" class="doc-section">
+          <h2>12. نبض ومضات (Wamdat Pulse)</h2>
+          <p><strong>نبض ومضات</strong> هو شريط إعلانات وحملات مدمج في أعلى المتجر، يتيح لك تشغيل حتى <strong>10 حملات</strong> بعروض موقّتة ووجهات متنوعة دون الحاجة إلى إضافات خارجية.</p>
+          <figure class="doc-figure"><img src="../assets/screenshots/pulse-bar-ar.jpg" alt="شريط نبض ومضات النظيف بالعربية ويعرض الحملات التوضيحية" width="1418" height="45" loading="lazy" /><figcaption>الصف الأول موسوم بأنه اختبار توضيحي؛ ولا يثبت خصماً فعلياً أو توصيلاً مجانياً.</figcaption></figure>
+
+          <h3>قائمة الإعلانات والتفاصيل الطويلة ومنتقي المنتجات</h3>
+          <p>تحققنا في المعاينة المحلية بالعربية من قائمة الحملات الست، والتفاصيل الكاملة لإعلان العمل والدراسة، وقائمة «مختارات المتجر» التي تضم ثلاثة منتجات. تعرض الصور محتوى المعاينة فقط.</p>
+          <div class="doc-figure-grid">
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-drawer-all-ar.jpg" alt="نافذة نبض ومضات النظيفة بالعربية وتضم الحملات التجريبية الست" width="545" height="552" loading="lazy" /><figcaption>تظهر القائمة دون خلفية المتجر أو شارة بيئة التطوير.</figcaption></figure>
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-long-details-ar.jpg" alt="التفاصيل العربية الكاملة لإعلان العمل والدراسة في نبض ومضات" width="511" height="197" loading="lazy" /><figcaption>النص التوضيحي الكامل وزر تصنيف الحواسيب.</figcaption></figure>
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-multi-product-picker-ar.jpg" alt="مختارات المتجر في نبض ومضات مع ثلاث وجهات للمنتجات" width="511" height="285" loading="lazy" /><figcaption>ثلاث وجهات منتجات في القائمة العربية؛ لم يُنفذ أي إجراء سلة أو طلب.</figcaption></figure>
+          </div>
+
+          <h3>ثانياً: الوجهات الـ 13 المدعومة لكل حملة</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>#</th><th>نوع الوجهة في لوحة سلة</th><th>ماذا يحدث عند النقر؟</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>بدون رابط (إعلان معلوماتي)</td><td>يعرض الإعلان كمعلومة، ويفتح نافذة التفاصيل عند وجود نص طويل أو وصف.</td></tr>
+                <tr><td>2</td><td>منتج واحد</td><td>ينتقل مباشرة إلى صفحة المنتج المختار بلغة الزائر.</td></tr>
+                <tr><td>3</td><td>عدة منتجات</td><td>يفتح قائمة اختيار تفاعلية تضم حتى 24 منتجاً مختاراً.</td></tr>
+                <tr><td>4</td><td>تصنيف واحد</td><td>ينتقل مباشرة إلى صفحة التصنيف المختار.</td></tr>
+                <tr><td>5</td><td>عدة تصنيفات</td><td>يفتح قائمة اختيار تفاعلية تضم حتى 24 تصنيفاً مختاراً.</td></tr>
+                <tr><td>6</td><td>ماركة تجارية</td><td>ينتقل إلى صفحة الماركة، أو صفحة جميع الماركات عند عدم التحديد.</td></tr>
+                <tr><td>7</td><td>العروض</td><td>ينتقل مباشرة إلى صفحة عروض وتخفيضات المتجر.</td></tr>
+                <tr><td>8</td><td>الأحدث</td><td>ينتقل إلى صفحة أحدث المنتجات.</td></tr>
+                <tr><td>9</td><td>الأكثر مبيعاً</td><td>ينتقل إلى صفحة المنتجات الأكثر مبيعاً.</td></tr>
+                <tr><td>10</td><td>صفحة تعريفية</td><td>ينتقل إلى الصفحة التعريفية أو الهبوط المختارة.</td></tr>
+                <tr><td>11</td><td>المدونة / مقال</td><td>ينتقل إلى المقال المختار أو إلى الصفحة الرئيسية للمدونة.</td></tr>
+                <tr><td>12</td><td>رابط خارجي آمن (HTTPS)</td><td>يفتح الرابط الخارجي في نافذة جديدة (يقبل روابط <code>https://</code> الآمنة فقط).</td></tr>
+                <tr><td>13</td><td>واتساب</td><td>يفتح محادثة واتساب مع رسالة مبدئية اختيارية باستخدام رقم واتساب المتجر الصالح.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>ثالثاً: أساليب الحركة، الجدولة بتوقيت الرياض، والألوان</h3>
+          <ul>
+            <li><strong>أساليب العرض:</strong> شريط متحرك مستمر (الافتراضي)، أو انزلاق، أو تلاشي، مع إمكانية اختيار التبديل التلقائي أو اليدوي أو الثابت والتحكم في السرعة ومدة بقاء الإعلان (3 إلى 30 ثانية).</li>
+            <li><strong>خيارات الجوال والتثبيت:</strong> تخطيط جوال متكيّف أو مضغوط أو بطاقة، خيار إيقاف الحركة التلقائية على الجوال، وخيار تثبيت الشريط أثناء التمرير (يُلغى تلقائياً على الشاشات القصيرة لحماية مساحة القراءة).</li>
+            <li><strong>الجدولة بتوقيت الرياض (UTC+03:00):</strong> حدّد تاريخ البداية والنهاية لكل حملة بتوقيت الرياض، فتبدأ الحملة وتنتهي تلقائياً في موعدها، مع ترتيب الحملات حسب الأولوية (1 إلى 99، حيث 1 هي الأعلى).</li>
+            <li><strong>التعايش مع إعلانات سلة والألوان:</strong> يعمل الشريط افتراضياً بوضع الأولوية لإعلان سلة الأصلي (أو عرض الاثنين معاً)، ويدعم ألوان الثيم أو ألواناً مخصصة مع تصحيح تلقائي لتباين النص ليبقى مقروءاً دائماً.</li>
+            <li><strong>إخفاء الجلسة:</strong> إذا أغلق الزائر الشريط يختفي طوال جلسته الحالية فقط، ويعود للظهور تلقائياً إذا قمت بتعديل نص الحملة أو موعدها.</li>
+          </ul>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>أمثلة لصيغة جدولة الحملات بتوقيت الرياض</span>
+              <button class="copy-btn" type="button">نسخ</button>
+            </div>
+            <pre><code>بداية الحملة: 2026-12-01 18:00
+نهاية الحملة: 2026-12-08 00:00
+
+# أو بالتاريخ فقط (تبدأ وتنتهي الساعة 12:00 منتصف الليل بتوقيت الرياض):
+بداية الحملة: 2026-12-10
+نهاية الحملة: 2026-12-15</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>مرجع تقني اختياري: مفاتيح إعدادات نبض ومضات</summary>
+            <div class="tech-ref-body">
+              <p>مجموعة الحملات: <code>pulse_items</code> (حتى 10 عناصر؛ شارة حتى 32 حرفاً، زر حتى 40 حرفاً، أولوية <code>priority</code> من 1–99، جدولة <code>start_at</code> / <code>end_at</code> بتوقيت <code>Asia/Riyadh</code> بنطاق <code>start &lt;= now &lt; end</code>).</p>
+              <p>قيم الوجهة <code>destination_type</code>: <code>none</code>، <code>product</code>، <code>products</code>، <code>category</code>، <code>categories</code>، <code>brand</code>، <code>offers</code>، <code>latest</code>، <code>best_selling</code>، <code>page</code>، <code>blog</code>، <code>external_url</code>، <code>whatsapp</code>.</p>
+              <p>خيارات العرض: <code>pulse_enabled</code>، <code>pulse_transition</code> (<code>ticker</code> | <code>slide</code> | <code>fade</code>)، <code>pulse_display_mode</code> (<code>auto</code> | <code>manual</code> | <code>static</code>)، <code>pulse_interval_sec</code> (3–30)، <code>pulse_transition_speed</code> (<code>slow</code> 1200ms / <code>normal</code> 800ms / <code>fast</code> 400ms)، <code>pulse_ticker_speed</code> (<code>slow</code> 25px/s / <code>normal</code> 45px/s / <code>fast</code> 70px/s)، <code>pulse_mobile_layout</code> (<code>adaptive</code> | <code>compact</code> | <code>card</code>)، <code>pulse_mobile_autoplay</code>، <code>pulse_sticky</code>، <code>pulse_dismissible</code> (تخزين الجلسة <code>wmd.pulse.v2.dismissed.&lt;storeId&gt;</code>)، <code>pulse_visibility</code> (<code>all</code> | <code>home</code> | <code>catalog</code> | <code>product</code> | <code>no_cart</code>)، <code>pulse_native_mode</code> (<code>native_first</code> | <code>both</code>)، <code>pulse_color_mode</code> (<code>theme</code> | <code>custom</code>)، <code>pulse_bg_color</code>، <code>pulse_text_color</code> (حماية تباين WCAG 4.5:1).</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- 13. FAQ -->
+        <section id="faq" class="doc-section">
+          <h2>13. الأسئلة الشائعة</h2>
+
+          <details class="faq-item">
+            <summary>لماذا لا يظهر زر الواتساب العائم بعد تفعيله؟</summary>
+            <div class="faq-body">يتحقق الثيم من أمرين: وجود رقم دولي صالح (مثل <code>+9665XXXXXXXX</code>) في إعداد الواتساب أو بيانات تواصل متجرك بسلة، وعدم وجود زر واتساب عائم مضاف مسبقاً من تطبيق خارجي لتجنّب التكرار.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>فعّلت طي خيارات المنتج لكنها ما زالت تظهر مفتوحة، لماذا؟</summary>
+            <div class="faq-body">عندما يحتوي المنتج على خيارين أو أقل، تُعرض خياراته مفتوحة دائماً لتسريع الاختيار؛ أما الطي فيعمل تلقائياً مع المنتجات التي تحتوي على 3 خيارات فأكثر.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>لماذا لا يظهر شريط «نبض ومضات» رغم تفعيله؟</summary>
+            <div class="faq-body">تأكد من وجود حملة مفعّلة واحدة على الأقل ضمن وقت جدولة صالح بتوقيت الرياض، وأن نطاق الظهور يشمل الصفحة الحالية. وإذا كان لديك إعلان أصلي من سلة في نفس الصفحة، فبدّل وضع التعايش من «الأولوية لإعلان سلة» إلى «عرض الاثنين معاً».</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل تؤثر أدوات صفحة المنتج (مستشار السعة، فاحص الجهاز، Bento، قائمة العلبة) على السعر أو المخزون؟</summary>
+            <div class="faq-body">لا؛ جميع هذه الأدوات معلوماتية وإرشادية فقط ولا تغيّر السعر أو المخزون أو بيانات السلة.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>لماذا لا تظهر معلومات المتجر أسفل الشعار رغم تفعيل خيارها؟</summary>
+            <div class="faq-body">يعمل هذا الخيار مع تخطيط رأس الصفحة المبسّط فقط، وإذا كان خيار «في الصفحة الرئيسية فقط» مفعّلاً فستظهر المعلومات على الرئيسية دون الصفحات الداخلية.</div>
+          </details>
+        </section>
+
+        <!-- 14. TROUBLESHOOTING -->
+        <section id="troubleshooting" class="doc-section">
+          <h2>14. استكشاف الأخطاء وإصلاحها</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>الحالة الملاحظة</th><th>السبب المحتمل</th><th>الحل الموصى به</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>عنصر الماركات التجارية لا يظهر في الرئيسية</td><td>لم يتم تحديد أي ماركات داخل العنصر.</td><td>افتح إعدادات عنصر الماركات التجارية وحدد ماركة واحدة على الأقل ثم احفظ.</td></tr>
+                <tr><td>عنصر «عرض خاص + منتجات» لا يعرض بطاقة العرض الكبير</td><td>لم يتم اختيار المنتج المخفّض الرئيسي.</td><td>اختر منتجاً عليه تخفيض نشط في حقل المنتج الرئيسي وأضف عنوان القسم.</td></tr>
+                <tr><td>حملة نبض ومضات المجدولة لا تظهر في موعدها</td><td>صيغة التاريخ غير صحيحة أو تاريخ النهاية يسبق البداية.</td><td>أدخل التاريخ بصيغة <code>YYYY-MM-DD HH:MM</code> بتوقيت الرياض وتأكد أن النهاية بعد البداية.</td></tr>
+                <tr><td>الرابط الخارجي في نبض ومضات لا يفتح</td><td>الرابط يبدأ بـ <code>http://</code> أو غير مكتمل.</td><td>أدخل رابطاً يبدأ بـ <code>https://</code> بشكل صحيح.</td></tr>
+                <tr><td>تفاوت ارتفاع بطاقات المنتجات في الصف الواحد</td><td>اختلاف نسب صور المنتجات مع تفعيل الوضع التلقائي.</td><td>اختر نسبة صورة ثابتة مثل مربعة (1:1) أو أفقية (4:3) في إعداد صورة بطاقة المنتج.</td></tr>
+                <tr><td>أغلقت شريط نبض ومضات أثناء المعاينة وأريد إظهاره مجدداً</td><td>يُحفظ الإغلاق للجلسة الحالية في التبويب.</td><td>افتح تبويباً جديداً أو عدّل نص الحملة أو موعدها فيظهر الشريط مجدداً.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 15. KNOWN PLATFORM LIMITATIONS -->
+        <section id="platform-limitations" class="doc-section">
+          <h2>15. حدود وقيود معروفة</h2>
+          <ul>
+            <li><strong>العمليات المرتبطة بنطاق المتجر الفعلي:</strong> تعتمد عمليات إتمام الدفع وتبديل العملة ومزامنة المفضلة على بيئة متجر سلة المستضاف على نطاق متجرك الفعلي.</li>
+            <li><strong>تفاوت مقاسات صور المنتجات:</strong> لأن الصور المرفوعة قد تختلف أبعادها من منتج لآخر، يعتمد معرض صفحة المنتج إطاراً ثابت النسبة (4:3) مع إظهار الصورة كاملة افتراضياً لمنع اهتزاز الصفحة أثناء التصفح.</li>
+            <li><strong>العناصر التفاعلية المدمجة من سلة:</strong> تعمل بعض العناصر التفاعلية (مثل زر الإضافة للسلة، الفلاتر، والتقييمات) من خلال مكونات منصة سلة نفسها.</li>
+            <li><strong>نطاق بعض الخيارات:</strong> يظهر شريط معلومات المتجر أسفل الشعار في الرأس المبسّط فقط، وتبقى خيارات المنتج مفتوحة تلقائياً عندما يكون عددها خيارين أو أقل.</li>
+            <li><strong>نطاق التحقق:</strong> جرى التحقق من المزايا المشروحة في بيئات المعاينة والاختبار، وينصح دائماً بمراجعة إعدادات متجرك الفعلية ومحتواه بعد التفعيل قبل إطلاق الحملات للعملاء.</li>
+          </ul>
+        </section>
+
+        <!-- 16. SUPPORT -->
+        <section id="support" class="doc-section">
+          <h2>16. الدعم والتواصل</h2>
+          <p>يُنشر ثيم <strong>ومضات (Wamdat)</strong> ويدعمه فريق <strong>AccountTechs Fusion Limited</strong>. للاستفسارات التجارية أو المساعدة في تهيئة الثيم على متجرك في سلة، تواصل معنا عبر القنوات التالية:</p>
+          <ul>
+            <li><strong>الناشر:</strong> AccountTechs Fusion Limited</li>
+            <li><strong>الموقع الإلكتروني:</strong> <a href="https://actechsit.com/" target="_blank" rel="noopener noreferrer">https://actechsit.com/</a></li>
+            <li><strong>البريد الإلكتروني للدعم:</strong> <a href="mailto:info@actechsit.com">info@actechsit.com</a></li>
+          </ul>
+          <div class="callout callout-tip">
+            <strong>لتسريع معالجة طلب الدعم</strong>
+            يُفضّل إرسال رابط متجرك، نوع الجهاز والمتصفح، لقطة شاشة واضحة للملاحظة، واسم القسم أو الخيار المعني من هذا الدليل.
+          </div>
+        </section>
+
+        <footer class="docs-footer">
+          <div><strong>ثيم ومضات (Wamdat)</strong> — دليل التاجر · نشر <strong>AccountTechs Fusion Limited</strong></div>
+          <div>
+            <a href="https://actechsit.com/" target="_blank" rel="noopener noreferrer">actechsit.com</a>
+            &nbsp;·&nbsp;
+            <a href="mailto:info@actechsit.com">info@actechsit.com</a>
+            &nbsp;·&nbsp;
+            <a href="../en/index.html" hreflang="en">English Guide</a>
+          </div>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/docs.js" defer></script>
+</body>
+</html>

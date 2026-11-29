@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="wmd-brand-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03045E"/>
+      <stop offset="58%" stop-color="#023E8A"/>
+      <stop offset="100%" stop-color="#0277B6"/>
+    </linearGradient>
+    <linearGradient id="wmd-brand-spark" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#CBF0F8"/>
+      <stop offset="100%" stop-color="#48CBE4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#wmd-brand-bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="15" stroke="#48CBE4" stroke-opacity="0.34" stroke-width="1.5"/>
+  <path d="M32 12L37.4 26.6L52 32L37.4 37.4L32 52L26.6 37.4L12 32L26.6 26.6L32 12Z" fill="url(#wmd-brand-spark)"/>
+  <path d="M32 23.5L35 29L40.5 32L35 35L32 40.5L29 35L23.5 32L29 29L32 23.5Z" fill="#03045E"/>
+  <circle cx="32" cy="32" r="2.6" fill="#48CBE4"/>
+  <circle cx="46.5" cy="17.5" r="2.5" fill="#48CBE4"/>
+</svg>

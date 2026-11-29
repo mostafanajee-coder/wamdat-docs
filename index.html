@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دليل ثيم ومضات | Wamdat Theme Guide</title>
+  <meta name="description" content="دليل التاجر لإعداد وتخصيص ثيم ومضات على متاجر سلة — من نشر AccountTechs Fusion Limited. Merchant guide for Wamdat theme on Salla — published by AccountTechs Fusion Limited." />
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/wamdat-mark.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('choose') === '1') return;
+        var saved = window.localStorage.getItem('wamdat.docs.lang');
+        var target = saved === 'en' ? './en/index.html' : './ar/index.html';
+        if (window.location.hash) target += window.location.hash;
+        window.location.replace(target);
+      } catch (e) {
+        window.location.replace('./ar/index.html');
+      }
+    })();
+  </script>
+</head>
+<body class="gateway-body">
+  <main class="gateway-card" aria-labelledby="gateway-title">
+    <div class="gateway-brand">
+      <img src="./assets/brand/wamdat-mark.svg" alt="شعار ومضات" width="44" height="44" />
+      <span class="gateway-wordmark">WAMDAT</span>
+    </div>
+    <h1 id="gateway-title">دليل ثيم ومضات — Wamdat Theme Guide</h1>
+    <p>من نشر <strong>AccountTechs Fusion Limited</strong>. اختر لغة الدليل للمتابعة.<br />Published by <strong>AccountTechs Fusion Limited</strong>. Choose your guide language to continue.</p>
+    <div class="gateway-actions">
+      <a class="btn btn-primary" href="./ar/index.html" lang="ar" dir="rtl">الدليل العربي (RTL)</a>
+      <a class="btn btn-secondary" href="./en/index.html" lang="en" dir="ltr">English Guide (LTR)</a>
+    </div>
+  </main>
+</body>
+</html>

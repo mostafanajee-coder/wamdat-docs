@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wamdat Theme Merchant Guide | AccountTechs Fusion Limited</title>
+  <meta name="description" content="Merchant setup and customization guide for the Wamdat theme on Salla — published by AccountTechs Fusion Limited. Covers global options, homepage components, product page helpers, mobile navigation, and Wamdat Pulse." />
+  <link rel="icon" type="image/svg+xml" href="../assets/brand/wamdat-mark.svg" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-start">
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="docs-sidebar" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <a class="brand-link" href="#introduction">
+          <img class="brand-logo" src="../assets/brand/wamdat-mark.svg" alt="Wamdat logo" width="32" height="32" />
+          <span class="brand-text">
+            <span class="brand-name">Wamdat — ومضات</span>
+            <span class="brand-sub">Merchant Guide · AccountTechs Fusion Limited</span>
+          </span>
+        </a>
+      </div>
+      <div class="header-end">
+        <span class="badge-release">Published by AccountTechs Fusion Limited</span>
+        <a id="lang-switch" class="lang-switch" href="../ar/index.html" data-base-href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Wamdat guide navigation">
+      <div class="sidebar-mobile-head">
+        <span class="sidebar-mobile-title">Table of Contents</span>
+        <button id="sidebar-close" class="sidebar-close" type="button" aria-label="Close navigation">×</button>
+      </div>
+      <div class="sidebar-search-wrap">
+        <input id="toc-search" class="sidebar-search" type="search" placeholder="Filter sections (e.g. Pulse, WhatsApp, Product)..." aria-label="Filter guide sections" />
+      </div>
+      <nav class="toc-nav" aria-label="Guide sections">
+        <div class="toc-group-label">Getting Started</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link is-active" href="#introduction" data-keywords="introduction overview wamdat publisher">1. Introduction to Wamdat</a></li>
+          <li class="toc-item"><a class="toc-link" href="#installation" data-keywords="install setup configuration salla">2. Installation &amp; Initial Setup</a></li>
+          <li class="toc-item"><a class="toc-link" href="#global-settings" data-keywords="global settings theme options">3. Global Theme Options</a></li>
+        </ul>
+
+        <div class="toc-group-label">Identity &amp; Structure</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#header-navigation" data-keywords="header navigation lite default sticky">4. Header &amp; Navigation</a></li>
+          <li class="toc-item"><a class="toc-link" href="#footer-settings" data-keywords="footer dark light links">5. Footer Settings</a></li>
+          <li class="toc-item"><a class="toc-link" href="#colors-typography" data-keywords="colors typography ocean blue contrast fonts">6. Colors &amp; Typography</a></li>
+        </ul>
+
+        <div class="toc-group-label">Pages &amp; Components</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#homepage-components" data-keywords="homepage components 11 slider brands blog banners offers">7. Homepage Components (11)</a></li>
+          <li class="toc-item"><a class="toc-link" href="#product-page" data-keywords="product page pdp gallery variant advisor device checker bento box">8. Product Page Features</a></li>
+          <li class="toc-item"><a class="toc-link" href="#catalog-filtering" data-keywords="catalog filtering grid list ratio filters">9. Catalog &amp; Filtering</a></li>
+        </ul>
+
+        <div class="toc-group-label">Engagement &amp; Campaigns</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#floating-controls" data-keywords="floating controls whatsapp back to top">10. Floating Controls</a></li>
+          <li class="toc-item"><a class="toc-link" href="#mobile-navigation" data-keywords="mobile navigation bottom bar dock purchase controls">11. Mobile Navigation &amp; Purchase Controls</a></li>
+          <li class="toc-item"><a class="toc-link" href="#wamdat-pulse" data-keywords="pulse announcements ticker riyadh schedule 13 destinations">12. Wamdat Pulse</a></li>
+        </ul>
+
+        <div class="toc-group-label">Help &amp; Support</div>
+        <ul class="toc-list">
+          <li class="toc-item"><a class="toc-link" href="#faq" data-keywords="faq questions answers">13. Frequently Asked Questions</a></li>
+          <li class="toc-item"><a class="toc-link" href="#troubleshooting" data-keywords="troubleshooting fixes debug">14. Troubleshooting</a></li>
+          <li class="toc-item"><a class="toc-link" href="#platform-limitations" data-keywords="platform limitations salla constraints">15. Known Limitations</a></li>
+          <li class="toc-item"><a class="toc-link" href="#support" data-keywords="support contact email actechsit accounttechs">16. Support &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="docs-main">
+      <div class="docs-container">
+
+        <header class="doc-hero">
+          <span class="hero-kicker">Merchant Guide — English (LTR) · Published by AccountTechs Fusion Limited</span>
+          <h1>Wamdat Theme Setup &amp; Customization Guide</h1>
+          <p>A practical store-owner guide to configuring the <strong>Wamdat</strong> theme on Salla—covering all 11 homepage components, optional product-page helpers, mobile navigation and purchase controls, and the built-in <strong>Wamdat Pulse</strong> announcement bar, with no coding required.</p>
+          <div class="hero-stats">
+            <span class="hero-pill">11 Homepage Components</span>
+            <span class="hero-pill">Arabic RTL &amp; English LTR</span>
+            <span class="hero-pill">Wamdat Pulse (13 Destinations)</span>
+            <span class="hero-pill">4 Product Page Helpers</span>
+          </div>
+        </header>
+
+        <!-- 1. INTRODUCTION -->
+        <section id="introduction" class="doc-section">
+          <h2>1. Introduction to Wamdat</h2>
+          <p><strong>Wamdat (ومضات)</strong> is an independent storefront theme created and published by <strong>AccountTechs Fusion Limited</strong> for Salla stores. Built around a clear <strong>Ocean Blue</strong> visual system with native Arabic (RTL) and English (LTR) layouts, Wamdat is designed for electronics, smart devices, accessories, and modern multi-category retail catalogs.</p>
+
+          <div class="callout">
+            <strong>Publisher &amp; Independence Notice</strong>
+            This documentation is authored and published by <strong>AccountTechs Fusion Limited</strong> as the publisher of the Wamdat theme. It is not authored by or endorsed by Salla. All options described here correspond to settings managed inside your Salla store design panel.
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature-card">
+              <h4>11 Homepage Components</h4>
+              <p>Enhanced hero sliders, text-card sliders, quick links, tabbed product grids, special-offer and featured-product layouts, background sliders, bento banners, brand grids, custom testimonials, and blog sections.</p>
+            </div>
+            <div class="feature-card">
+              <h4>4 Optional Product Page Helpers</h4>
+              <p>Smart Variant Advisor, My Device Checker for accessories, Bento Spec Highlights, and In The Box Checklist paired with a layout-stable product gallery.</p>
+            </div>
+            <div class="feature-card">
+              <h4>Built-In Wamdat Pulse Bar</h4>
+              <p>Run up to 10 scheduled store announcements with 13 destination types, an All Announcements drawer, full long-announcement details, and multi-product pickers.</p>
+            </div>
+            <div class="feature-card">
+              <h4>Mobile Dock &amp; Safe Floating Controls</h4>
+              <p>A 5-column mobile bottom navigation bar paired with floating WhatsApp and Back-to-Top buttons that automatically stay clear of purchase controls and modals.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. INSTALLATION -->
+        <section id="installation" class="doc-section">
+          <h2>2. Installation &amp; Initial Setup</h2>
+          <p>After activating <strong>Wamdat</strong> on your Salla store, follow these steps to configure your storefront cleanly:</p>
+          <ol>
+            <li>In your Salla Merchant Dashboard, go to <strong>Store Design &rarr; Themes</strong> and activate <strong>Wamdat</strong>.</li>
+            <li>Click <strong>Customize</strong>, then choose your store's primary accent color and font under <strong>Design Options</strong>.</li>
+            <li>Open <strong>Theme Options</strong> to pick your preferred header layout (Lite by default, or Default with a top bar) and footer appearance (Dark or Light).</li>
+            <li>Choose your default product card orientation (vertical or horizontal) and image ratio to match your catalog photos.</li>
+            <li>Under <strong>Homepage Components</strong>, add and arrange the sections you need from the 11 available blocks and connect them to your products, categories, brands, and blog articles.</li>
+            <li>Optionally turn on product-page helpers, floating WhatsApp, and Wamdat Pulse, then click <strong>Save</strong> and review your store on desktop and mobile in both Arabic and English.</li>
+          </ol>
+
+          <div class="callout callout-tip">
+            <strong>Catalog consistency tip</strong>
+            If your product photos have mixed dimensions, select a fixed ratio such as <strong>Square (1:1)</strong> or <strong>Landscape (4:3)</strong> in the product card image setting so catalog rows stay visually aligned.
+          </div>
+        </section>
+
+        <!-- 3. GLOBAL SETTINGS -->
+        <section id="global-settings" class="doc-section">
+          <h2>3. Global Theme Options</h2>
+          <p>All theme options are organized inside Salla's <strong>Theme Options</strong> panel. The table below summarizes global storefront controls outside Wamdat Pulse (covered in Section 12):</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Option in Salla Panel</th>
+                  <th>Default</th>
+                  <th>Storefront Effect</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Header layout</td><td>Lite</td><td>Switches between the centered Lite header and the full Default header with a top utility bar.</td></tr>
+                <tr><td>Single-row menu with "More"</td><td>On</td><td>Keeps the Default header menu on a single row and moves extra links into a "More" dropdown.</td></tr>
+                <tr><td>Show store info below header</td><td>Off</td><td>Displays store name, description, and contact/social links beneath the logo (Lite header only), with an option to limit it to the homepage.</td></tr>
+                <tr><td>Sticky header on scroll</td><td>Off</td><td>Pins the main navigation bar to the top of the screen while scrolling.</td></tr>
+                <tr><td>Dark top bar &amp; Important links</td><td>On</td><td>Styles the top utility bar dark and displays links to your blog and informational pages.</td></tr>
+                <tr><td>Homepage intro strip</td><td>On</td><td>Shows an introductory block at the top of the homepage populated automatically from your store name, description, latest products, and categories.</td></tr>
+                <tr><td>Product card layout &amp; image ratio</td><td>Vertical / Auto</td><td>Sets vertical or horizontal cards and image framing (Auto, Square 1:1, Landscape 4:3, or Portrait 3:4).</td></tr>
+                <tr><td>Show "View All" button on homepage</td><td>Off</td><td>Displays "View All" links on supporting homepage blocks such as Brands.</td></tr>
+                <tr><td>Dark footer mode</td><td>On</td><td>Switches the footer between dark and light backgrounds.</td></tr>
+                <tr><td>Enhanced add-to-cart toast</td><td>On</td><td>Shows a clear confirmation toast whenever a shopper adds an item to cart.</td></tr>
+                <tr><td>"Notify me when available" on cards</td><td>On</td><td>Places a restock alert button directly on out-of-stock product cards.</td></tr>
+                <tr><td>Breadcrumbs on catalog &amp; product pages</td><td>On</td><td>Displays breadcrumb trails to help shoppers navigate back to parent categories.</td></tr>
+                <tr><td>Mobile sticky purchase bar</td><td>On</td><td>Keeps quantity and Add to Cart reachable at the bottom of mobile screens on product pages.</td></tr>
+                <tr><td>Collapsible product options</td><td>On</td><td>Summarizes products with 3 or more options into a collapsible panel (products with 2 or fewer options always stay expanded).</td></tr>
+                <tr><td>Product gallery fit &amp; zoom</td><td>Contain / Zoom off</td><td>Displays full uncropped product photos by default, with an option to fill the frame or enable zoom.</td></tr>
+                <tr><td>Back-to-Top &amp; Floating WhatsApp</td><td>Back-to-Top on / WhatsApp off</td><td>Quick-access floating buttons positioned cleanly away from purchase actions and mobile navigation.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Global Setting Keys</summary>
+            <div class="tech-ref-body">
+              <p>Corresponding setting IDs in the theme manifest:</p>
+              <p><code>header_layout</code>, <code>enable_more_menu</code>, <code>header_show_store_info</code>, <code>header_store_info_home_only</code>, <code>header_is_sticky</code>, <code>topnav_is_dark</code>, <code>important_links</code>, <code>wameed_home_intro</code>, <code>product_card_layout</code>, <code>product_card_img_ratio</code>, <code>squar_photo_bg_image_size</code>, <code>vertical_fixed_products</code>, <code>is_more_button_enabled</code>, <code>footer_is_dark</code>, <code>enable_add_product_toast</code>, <code>notify_when_available_in_card</code>, <code>product_index_show_breadcrumbs</code>, <code>product_show_breadcrumbs</code>, <code>sticky_add_to_cart</code>, <code>product_options_collapsible</code>, <code>show_tags</code>, <code>slider_background_size</code>, <code>imageZoom</code>, <code>enable_back_to_top</code>, <code>enable_floating_whatsapp</code>.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- 4. HEADER & NAVIGATION -->
+        <section id="header-navigation" class="doc-section">
+          <h2>4. Header &amp; Navigation</h2>
+          <p>Wamdat offers two header styles so you can match either a focused brand storefront or a large multi-department catalog:</p>
+          <ul>
+            <li><strong>Lite Header (Default):</strong> Clean centered layout with menu trigger, instant search, account, and cart. Optionally shows store details and contact/social links beneath the logo (homepage-only or sitewide).</li>
+            <li><strong>Default Header:</strong> Adds a top utility bar (important pages, language, currency, branches) above a full horizontal navigation bar supporting mega-menus and category images.</li>
+            <li><strong>Automatic "More" Dropdown:</strong> Keeps the horizontal menu on a single tidy line by grouping overflow items into a "More" menu.</li>
+            <li><strong>Homepage Intro Strip:</strong> Pulls your store name, summary, latest products, and categories automatically from live store data without duplicate entry.</li>
+          </ul>
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Header Setting Keys</summary>
+            <div class="tech-ref-body">
+              <code>header_layout</code> (<code>lite</code> | <code>default</code>), <code>enable_more_menu</code>, <code>header_show_store_info</code>, <code>header_store_info_home_only</code>, <code>header_is_sticky</code>, <code>topnav_is_dark</code>, <code>important_links</code>, <code>wameed_home_intro</code>.
+            </div>
+          </details>
+        </section>
+
+        <!-- 5. FOOTER SETTINGS -->
+        <section id="footer-settings" class="doc-section">
+          <h2>5. Footer Settings</h2>
+          <p>The responsive footer presents your store logo, description, links, social profiles, mobile app badges, payment icons, and business verification details. Switch between two looks from the Footer section of Theme Options:</p>
+          <ul>
+            <li><strong>Dark Footer (Default):</strong> Deep slate surface aligned with Wamdat's Ocean Blue identity and clear high-contrast text.</li>
+            <li><strong>Light Footer:</strong> Clean light background for stores preferring a uniform light finish.</li>
+          </ul>
+          <p>Footer links, social channels, payment methods, VAT number, and business verification badges populate automatically from your Salla Store Settings.</p>
+        </section>
+
+        <!-- 6. COLORS & TYPOGRAPHY -->
+        <section id="colors-typography" class="doc-section">
+          <h2>6. Colors &amp; Typography</h2>
+          <p>Wamdat ships with an <strong>Ocean Blue</strong> visual palette while automatically respecting the primary store color and font you choose inside Salla's Design Options.</p>
+
+          <div class="swatch-grid">
+            <div class="swatch-card"><div class="swatch-chip" style="background:#03045e;"></div><div class="swatch-meta"><strong>Ocean Deep</strong><code>#03045e</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#0277b6;"></div><div class="swatch-meta"><strong>Ocean Blue</strong><code>#0277b6</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#48cbe4;"></div><div class="swatch-meta"><strong>Ocean Cyan</strong><code>#48cbe4</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#cbf0f8;"></div><div class="swatch-meta"><strong>Ocean Mist</strong><code>#cbf0f8</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#0f1929;"></div><div class="swatch-meta"><strong>Obsidian Slate</strong><code>#0f1929</code></div></div>
+            <div class="swatch-card"><div class="swatch-chip" style="background:#f3f9fc;"></div><div class="swatch-meta"><strong>Surface Alt</strong><code>#f3f9fc</code></div></div>
+          </div>
+
+          <ul>
+            <li><strong>Brand Accent Integration:</strong> Interactive buttons and active highlights reflect your chosen Salla primary color while surfaces and text maintain readable contrast.</li>
+            <li><strong>Bilingual RTL &amp; LTR Parity:</strong> Spacing, icons, and alignment mirror naturally between Arabic (RTL) and English (LTR).</li>
+          </ul>
+        </section>
+
+        <!-- 7. ALL 11 HOMEPAGE COMPONENTS -->
+        <section id="homepage-components" class="doc-section">
+          <h2>7. All 11 Homepage Components</h2>
+          <p>Wamdat includes <strong>11 addable homepage blocks</strong> that you can arrange in any order from Salla's homepage builder. Each card below explains what the component shows and which options you can customize:</p>
+
+          <div class="component-list">
+            <!-- 1 -->
+            <article class="component-card" id="comp-enhanced-slider">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-enhanced-slider.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-enhanced-slider.jpg" alt="Enhanced Animated Images component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>1. Enhanced Animated Images</h3></div>
+                <p>Full-width or boxed hero showcase with headline, description, action button, optional background video, and toggleable dark overlay.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Container width toggle, autoplay toggle, and slides (required image, optional video, title, description, button label, and link).</li>
+                  <li><strong>Image tip:</strong> Works best with clean product or lifestyle photography rather than graphics containing edge-aligned text.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="component-card" id="comp-photos-slider-with-text">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-photos-slider-with-text.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-photos-slider-with-text.jpg" alt="Animated Images with Text component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>2. Animated Images with Text</h3></div>
+                <p>Side-by-side storytelling cards pairing imagery or video with high-contrast text panels and direct links, pausing automatically when shoppers interact.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Container width, autoplay, and slides (image, optional video, title, description, CTA label, link, and overlay toggle).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="component-card" id="comp-main-links">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-main-links.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-main-links.jpg" alt="Quick Links component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>3. Quick Links</h3></div>
+                <p>Horizontal shortcut strip for instant access to store categories or custom links, with optional visual merging directly beneath a hero slider.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Section heading, merge with block above, navigation arrows, store categories with thumbnails, or custom icon/image links.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="component-card" id="comp-featured-products">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products.jpg" alt="Featured Products component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>4. Featured Products</h3></div>
+                <p>Tabbed product grid showing up to 10 products per tab from categories, best sellers, latest arrivals, top-rated items, tags, or hand-picked selections.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Add one or more tabs, name each tab, and select its product source; cards follow your global vertical/horizontal card layout.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="component-card" id="comp-featured-products-special-offer">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products-special-offer.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products-special-offer.jpg" alt="Special Offer card showing demo product 921015748 with an illustrative 20 percent discount." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>5. Special Offer + Products</h3></div>
+                <p>Displays a prominent selected sale product beside a curated product list. The preview uses product 921015748: SAR 2,319 sale price versus SAR 2,899 regular price (20%).</p><p><em>Clean local-preview capture of the selected demo phone card only. The 20% values are illustrative preview data, not a live offer; adjacent product images are excluded.</em></p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Required section heading, featured discounted product picker, and supporting product tabs.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="component-card" id="comp-featured-products-special-product">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-featured-products-special-product.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-featured-products-special-product.jpg" alt="Featured Product plus Products component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>6. Featured Product + Products</h3></div>
+                <p>Displays one or two editorial columns side by side without tab switching, each combining a large spotlight item with three compact horizontal cards.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Group title, product source, and optional spotlight product (when left empty, the first item from the source fills the spotlight slot automatically).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 7 -->
+            <article class="component-card" id="comp-slider-products-with-header">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-slider-products-with-header.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-slider-products-with-header.jpg" alt="Localized Slider Products with Header capture showing the current heading, description and View all action." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>7. Animated Products with a Background</h3></div>
+                <p>Animated product row with an optional background image, descriptive heading, and a localized display-all link when configured.</p><p><em>The actual EN DOM showed “View all”; clicking it opened the current store category under <code>/en/</code>. The thumbnail includes only the localized heading, description, and native display-all link.</em></p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Background image (recommended 1233×500 px), title, short description, product selection, and optional "View All" URL (leave empty to hide the button).</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 8 -->
+            <article class="component-card" id="comp-enhanced-square-banners">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-enhanced-square-banners.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-enhanced-square-banners.jpg" alt="Enhanced Square Banners component preview" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>8. Enhanced Square Images</h3></div>
+                <p>Bento-style promotional collage supporting up to five linked banner tiles with titles and short captions.</p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Banner collection (image, URL, title, description). Keep main subjects centered so responsive cropping looks clean on all screens.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 9 -->
+            <article class="component-card" id="comp-brands">
+              <div class="component-media"><picture><source srcset="../assets/components/wamdat-brands.webp" type="image/webp" /><img src="../assets/components/wamdat-brands.jpg" alt="Eight publisher-owned brand logos enlarged on a clean contact sheet; no storefront controls simulated." width="960" height="600" loading="lazy" /></picture></div>
+              <div class="component-body">
+                <div class="component-head"><h3>9. Brands</h3></div>
+                <p>Adaptive brand grid that renders five equal columns for up to 5 brands and automatically switches to a 4-column featured grid with tall accent cards when more than 5 brands are selected.</p><p><em>Eight original publisher-owned SVG-derived brand marks are framed and enlarged for readability. Arabic names are part of the source marks; no storefront UI is fabricated.</em></p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Optional section heading and brand selection; the "View All" link follows your global theme option.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="component-card" id="comp-custom-testimonials">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-custom-testimonials.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-custom-testimonials.jpg" alt="Illustrative preview of Custom Testimonials component" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>10. Custom Testimonials</h3></div>
+                <p>Interactive customer review carousel with star ratings, reviewer avatars, pagination indicator, and navigation arrows. <em>(The preview above uses clearly labeled illustrative demo text and placeholder avatars.)</em></p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Reviewer name, avatar image, star rating (default 5), and review text.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 11 -->
+            <article class="component-card" id="comp-blog">
+              <div class="component-media">
+                <picture>
+                  <source srcset="../assets/components/wamdat-blog.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-blog.jpg" alt="Genuine clean local-preview capture of the Blog component with configured demo article covers." width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>11. Blog</h3></div>
+                <p>Displays selected store articles with cover image, title, excerpt, publication date, and author over a customizable background color. All three demo articles now have verified 16:9 covers.</p><p><em>Genuine local-preview capture of the three selected articles with their loaded covers. Article titles and covers are demo-store content.</em></p>
+                <ul class="component-fields">
+                  <li><strong>Merchant options:</strong> Heading, optional subtitle, section background color, and selected blog posts.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Component Paths &amp; UUIDs</summary>
+            <div class="tech-ref-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>#</th><th>Component</th><th>Manifest Path</th><th>Component UUID</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>Enhanced Animated Images</td><td><code>home.enhanced-slider</code></td><td><code>186b3f4f-25cf-4d3c-abca-cef7eed6f0ab</code></td></tr>
+                    <tr><td>2</td><td>Animated Images with Text</td><td><code>home.photos-slider-with-text</code></td><td><code>7b65ae0b-e4d0-49d0-b723-7bf3547d5deb</code></td></tr>
+                    <tr><td>3</td><td>Quick Links</td><td><code>home.main-links</code></td><td><code>2b1b130b-5b37-422a-9683-e0fd367460c0</code></td></tr>
+                    <tr><td>4</td><td>Featured Products</td><td><code>home.featured-products</code></td><td><code>6a73e723-1357-43a3-ac70-de94a15280ef</code></td></tr>
+                    <tr><td>5</td><td>Special Offer + Products</td><td><code>home.featured-products-special-offer</code></td><td><code>5534e3c8-4c3c-480c-b547-d2f74d50f39e</code></td></tr>
+                    <tr><td>6</td><td>Featured Product + Products</td><td><code>home.featured-products-special-product</code></td><td><code>88cd8243-20fb-43df-be65-6a8bee601ea8</code></td></tr>
+                    <tr><td>7</td><td>Animated Products with a Background</td><td><code>home.slider-products-with-header</code></td><td><code>9a758d20-2ce4-4782-91fe-c04466464588</code></td></tr>
+                    <tr><td>8</td><td>Enhanced Square Images</td><td><code>home.enhanced-square-banners</code></td><td><code>b89edc4a-ce0b-468f-8323-2da48147bb32</code></td></tr>
+                    <tr><td>9</td><td>Brands</td><td><code>home.brands</code></td><td><code>25f6cf26-a53f-4954-9b32-739b311b32c7</code></td></tr>
+                    <tr><td>10</td><td>Custom Testimonials</td><td><code>home.custom-testimonials</code></td><td><code>541cc423-90c7-4230-8a33-a0342cfde4ad</code></td></tr>
+                    <tr><td>11</td><td>Blog</td><td><code>home.blog</code></td><td><code>f3372a16-2ec0-4345-b03f-867f443f628e</code></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- 8. PRODUCT PAGE -->
+        <section id="product-page" class="doc-section">
+          <h2>8. Product Page Features</h2>
+          <p>Wamdat keeps product pricing, variant controls, and purchase actions clear and steady while images load, and offers <strong>four optional decision-support helpers</strong> (disabled by default so you enable only what fits your catalog):</p>
+
+          <h3>Gallery Stability &amp; Purchase Flow</h3>
+          <ul>
+            <li><strong>Steady 4:3 Gallery Frame:</strong> Prevents price and Add to Cart controls from jumping as images load, keeping full photos uncropped by default with optional image zoom.</li>
+            <li><strong>Smart Collapsible Options:</strong> Collapses products with 3 or more options into a tidy summary bar while keeping products with 2 or fewer options expanded for quick selection.</li>
+            <li><strong>Mobile Sticky Purchase Bar:</strong> Keeps quantity and Add to Cart accessible as shoppers scroll on mobile devices.</li>
+          </ul>
+
+          <h3>1. Smart Variant Advisor</h3>
+          <p>For products with storage or RAM options, displays a concise guidance card beneath the selected tier with side-by-side price comparison without altering pricing, stock, or cart logic. You can use the built-in Arabic/English notes or enter custom notes for 128GB, 256GB, 512GB, and 1TB.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-smart-advisor-en.jpg" alt="Smart Variant Advisor showing the selected 512GB tier on demo product 243507690" width="548" height="152" loading="lazy" /><figcaption>Local preview capture after selecting 512GB and Obsidian Black; no cart action was taken.</figcaption></figure>
+
+          <h3>2. My Device Checker (for Accessories)</h3>
+          <p>Built for phone cases, screen protectors, and accessories that include a "Device Model" option. Shoppers can select their device to check whether a matching option is available, jump directly to that option, and optionally keep their device remembered in their browser with one-tap change or remove controls.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-device-checker-en.jpg" alt="My Device Checker with iPhone 16 Pro Max selected on accessory demo product 1976224050" width="457" height="135" loading="lazy" /><figcaption>The model is selected in the local draft. “Save my device” was left untouched, so this capture does not claim a saved compatibility result.</figcaption></figure>
+
+          <h3>3. Bento Spec Highlights</h3>
+          <p>Highlights up to 4 verified key specifications in scannable cards without duplicating the full specification table. Choose the card limit (2–4) and ordering priority (Balanced, Performance, or Portability &amp; Battery).</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-bento-specs-en.jpg" alt="Wamdat Bento specification cards on demo laptop product 1483260139" width="598" height="172" loading="lazy" /><figcaption>Genuine Wamdat component root with four rendered specification cards.</figcaption></figure>
+
+          <h3>4. In The Box Checklist</h3>
+          <p>Lists confirmed package contents from custom product fields. When item-specific fields are not set, you can optionally enable <strong>Category Guidance Templates</strong> (for phones/tablets, laptops, or accessories), which appear under a clearly labeled "Typical Box Contents" heading with a disclaimer advising shoppers to check the product description.</p>
+          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-in-the-box-en.jpg" alt="Wamdat In The Box Checklist on demo laptop product 1483260139" width="598" height="183" loading="lazy" /><figcaption>Genuine Wamdat checklist root with four rendered contents items.</figcaption></figure>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>Example category guidance template (Phones &amp; Tablets)</span>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <pre><code>Phone, USB-C cable, SIM ejector pin, Quick start guide, Not included: Power adapter</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Product Page Helper Setting Keys</summary>
+            <div class="tech-ref-body">
+              <ul>
+                <li>Smart Variant Advisor: <code>enable_smart_variant_advisor</code>, <code>smart_advisor_note_128gb</code>, <code>smart_advisor_note_256gb</code>, <code>smart_advisor_note_512gb</code>, <code>smart_advisor_note_1tb</code>.</li>
+                <li>My Device Checker: <code>enable_my_device_checker</code>, <code>my_device_allow_persist</code>.</li>
+                <li>Bento Spec Highlights: <code>enable_bento_spec_highlights</code>, <code>bento_max_cards</code> (2–4), <code>bento_display_priority</code> (<code>balanced</code> | <code>performance</code> | <code>portability</code>).</li>
+                <li>In The Box Checklist: <code>enable_in_the_box_checklist</code>, <code>in_the_box_max_items</code> (4–6), <code>in_the_box_enable_category_guidance</code>, <code>in_the_box_template_phones</code>, <code>in_the_box_template_laptops</code>, <code>in_the_box_template_accessories</code>.</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <!-- 9. CATALOG & FILTERING -->
+        <section id="catalog-filtering" class="doc-section">
+          <h2>9. Catalog &amp; Filtering</h2>
+          <p>Category, brand, offers, and search pages pair your store defaults with shopper-friendly browsing tools:</p>
+          <ul>
+            <li><strong>Default Layout &amp; Image Ratios:</strong> Set vertical or horizontal cards and uniform image aspect ratios from Global Theme Options.</li>
+            <li><strong>Shopper Grid/List Switcher:</strong> Visitors can switch between grid and list views at any time, and their preference is remembered in their browser.</li>
+            <li><strong>Native Salla Filters &amp; Sorting:</strong> Displays Salla's filter panel automatically whenever store filters are enabled, alongside sorting and breadcrumbs.</li>
+            <li><strong>Cart Feedback &amp; Restock Alerts:</strong> Supports add-to-cart confirmation toasts and "Notify me when available" buttons on out-of-stock cards.</li>
+          </ul>
+        </section>
+
+        <!-- 10. FLOATING CONTROLS -->
+        <section id="floating-controls" class="doc-section">
+          <h2>10. Floating Controls</h2>
+          <p>Wamdat manages both the <strong>Floating WhatsApp Button</strong> and the <strong>Back-to-Top Button</strong> in one coordinated stack that respects RTL/LTR direction and keeps checkout actions clear:</p>
+          <ul>
+            <li><strong>Floating WhatsApp Button:</strong> Enable it in Theme Options and enter an international number (such as <code>+9665XXXXXXXX</code>). If left blank, Wamdat automatically falls back to your store's Salla WhatsApp contact when valid, or stays hidden otherwise.</li>
+            <li><strong>Duplicate Prevention:</strong> Automatically hides the theme's WhatsApp button if a third-party WhatsApp app widget is already active on your store.</li>
+            <li><strong>Optional Prefilled Greeting:</strong> Add a default opening message (up to 240 characters) for shoppers starting a chat.</li>
+            <li><strong>Purchase Control Clearance:</strong> Floating buttons shift above the mobile bottom bar and sticky purchase bar, step aside from Add to Cart / Buy Now buttons, and hide automatically while dialogs, drawers, or mobile keyboards are open.</li>
+          </ul>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>Accepted international WhatsApp format (E.164)</span>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <pre><code>+966500000000
+# Or without leading plus sign:
+966500000000</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Floating Control Setting Keys</summary>
+            <div class="tech-ref-body">
+              <code>enable_floating_whatsapp</code>, <code>floating_whatsapp_number</code> (E.164 format), <code>floating_whatsapp_message</code> (max 240 chars), <code>enable_back_to_top</code>.
+            </div>
+          </details>
+        </section>
+
+        <!-- 11. MOBILE NAVIGATION -->
+        <section id="mobile-navigation" class="doc-section">
+          <h2>11. Mobile Navigation &amp; Purchase Controls</h2>
+          <p>On mobile devices, Wamdat displays a fixed <strong>5-column bottom navigation bar</strong> for thumb-friendly browsing, coordinated cleanly with product purchase controls and floating buttons:</p>
+          <ol>
+            <li><strong>Home:</strong> Direct return to the homepage.</li>
+            <li><strong>Main Menu / Categories:</strong> Opens the slide-over category navigation drawer.</li>
+            <li><strong>Search:</strong> Launches instant product search.</li>
+            <li><strong>Cart:</strong> Shows a live item count badge and links straight to cart.</li>
+            <li><strong>My Account:</strong> Opens the account sheet and quick links to store pages.</li>
+          </ol>
+
+          <figure class="doc-figure doc-figure-mobile">
+            <picture>
+              <source srcset="../assets/screenshots/mobile-nav-pdp-en.webp" type="image/webp" />
+              <img src="../assets/screenshots/mobile-nav-pdp-en.jpg" alt="Mobile navigation bottom bar and product purchase controls in English" loading="lazy" />
+            </picture>
+            <figcaption><strong>Mobile Experience (390 px):</strong> Clear storage picker, quantity selector, Add to Cart, and Buy Now controls with the floating WhatsApp button positioned neatly above the 5-column mobile dock.</figcaption>
+          </figure>
+        </section>
+
+        <!-- 12. WAMDAT PULSE -->
+        <section id="wamdat-pulse" class="doc-section">
+          <h2>12. Wamdat Pulse</h2>
+          <p><strong>Wamdat Pulse</strong> is a built-in announcement and promotion bar at the top of your storefront. You can schedule up to <strong>10 campaigns</strong> with 13 destination types without installing extra announcement apps.</p>
+          <figure class="doc-figure"><img src="../assets/screenshots/pulse-bar-en.jpg" alt="Clean English Wamdat Pulse bar showing the localized test campaigns" width="1418" height="45" loading="lazy" /><figcaption>The first row is explicitly illustrative test copy. Its 19% and free-delivery wording does not verify a live promotion.</figcaption></figure>
+
+          <h3>All Announcements, Long Details &amp; Multi-product Picker</h3>
+          <p>In the English local preview, we verified the six-row drawer, the complete Work &amp; Study details, and the three-item Store Picks list. These captures show local preview content only.</p>
+          <div class="doc-figure-grid">
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-drawer-all-en.jpg" alt="Clean English Wamdat Pulse drawer with all six demo campaigns" width="545" height="552" loading="lazy" /><figcaption>The drawer lists all six campaigns without storefront background or development overlay.</figcaption></figure>
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-long-details-en.jpg" alt="Full English Work and Study announcement details in Wamdat Pulse" width="511" height="197" loading="lazy" /><figcaption>The complete local-preview announcement text and its category action.</figcaption></figure>
+            <figure class="doc-figure"><img src="../assets/screenshots/pulse-multi-product-picker-en.jpg" alt="English Wamdat Pulse Store Picks with three product destinations" width="511" height="285" loading="lazy" /><figcaption>Three product destinations rendered in the English picker; no cart or order action was taken.</figcaption></figure>
+          </div>
+
+          <h3>All 13 Supported Destination Types</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>#</th><th>Destination Option</th><th>Storefront Behavior</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Informational (No link)</td><td>Displays a notice and opens the full details drawer when long copy or terms exist.</td></tr>
+                <tr><td>2</td><td>Single Product</td><td>Links directly to the selected product while keeping the shopper's current language.</td></tr>
+                <tr><td>3</td><td>Multiple Products</td><td>Opens an interactive picker listing up to 24 selected products.</td></tr>
+                <tr><td>4</td><td>Single Category</td><td>Links directly to the chosen category page.</td></tr>
+                <tr><td>5</td><td>Multiple Categories</td><td>Opens an interactive picker listing up to 24 selected categories.</td></tr>
+                <tr><td>6</td><td>Brand</td><td>Links to the selected brand or falls back to the All Brands page.</td></tr>
+                <tr><td>7</td><td>Offers</td><td>Links directly to your store's Offers page.</td></tr>
+                <tr><td>8</td><td>Latest Products</td><td>Links to the Latest Products listing.</td></tr>
+                <tr><td>9</td><td>Best Selling</td><td>Links to Best Selling products.</td></tr>
+                <tr><td>10</td><td>Store Page</td><td>Links to a chosen informational or landing page.</td></tr>
+                <tr><td>11</td><td>Blog / Article</td><td>Links to a selected blog post or falls back to the Blog index.</td></tr>
+                <tr><td>12</td><td>External HTTPS Link</td><td>Opens a secure <code>https://</code> link in a new tab (unsafe non-HTTPS links are ignored safely).</td></tr>
+                <tr><td>13</td><td>WhatsApp</td><td>Opens WhatsApp with an optional prefilled message using your valid store WhatsApp number.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Motion, Asia/Riyadh Scheduling, Coexistence &amp; Contrast</h3>
+          <ul>
+            <li><strong>Motion &amp; Timing:</strong> Choose Continuous Ticker (default), Slide, or Fade; Auto, Manual, or Static display modes; and adjust rotation interval (3–30 seconds) and speed. Reduced-motion preferences are honored automatically.</li>
+            <li><strong>Mobile &amp; Sticky Controls:</strong> Select Adaptive, Compact, or Card mobile layouts, toggle mobile autoplay, and optionally pin the bar while scrolling (automatically disabled on short screens to preserve reading space).</li>
+            <li><strong>Asia/Riyadh Scheduling (UTC+03:00):</strong> Set optional start and end timestamps in Riyadh time along with campaign priority (1–99, where 1 is highest priority).</li>
+            <li><strong>Native Salla Coexistence &amp; Color Contrast:</strong> Defaults to yielding whenever a native Salla announcement is active on the page (or switch to display both), and automatically ensures readable text contrast when custom colors are chosen.</li>
+            <li><strong>Session Dismissal:</strong> Dismissing the bar hides it only for the current browser session, and editing a campaign's text or schedule automatically makes it reappear.</li>
+          </ul>
+
+          <div class="code-block">
+            <div class="code-head">
+              <span>Example campaign schedule timestamps (Asia/Riyadh UTC+03:00)</span>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <pre><code>Start: 2026-12-01 18:00   # Starts at 6:00 PM Riyadh time (inclusive)
+End:   2026-12-08 00:00   # Ends at midnight Riyadh time (exclusive)
+
+# Date-only values resolve to 00:00 Asia/Riyadh:
+Start: 2026-12-10
+End:   2026-12-15</code></pre>
+          </div>
+
+          <details class="tech-ref">
+            <summary>Optional Technical Reference: Wamdat Pulse Setting Keys</summary>
+            <div class="tech-ref-body">
+              <p>Campaign collection: <code>pulse_items</code> (up to 10 items; badge &le; 32 chars, CTA label &le; 40 chars, <code>priority</code> 1–99, <code>start_at</code> / <code>end_at</code> evaluated in fixed <code>Asia/Riyadh</code> UTC+03:00 as <code>start &lt;= now &lt; end</code>).</p>
+              <p>Destination values (<code>destination_type</code>): <code>none</code>, <code>product</code>, <code>products</code>, <code>category</code>, <code>categories</code>, <code>brand</code>, <code>offers</code>, <code>latest</code>, <code>best_selling</code>, <code>page</code>, <code>blog</code>, <code>external_url</code>, <code>whatsapp</code>.</p>
+              <p>Display keys: <code>pulse_enabled</code>, <code>pulse_transition</code> (<code>ticker</code> | <code>slide</code> | <code>fade</code>), <code>pulse_display_mode</code> (<code>auto</code> | <code>manual</code> | <code>static</code>), <code>pulse_interval_sec</code> (3–30), <code>pulse_transition_speed</code> (<code>slow</code> 1200ms / <code>normal</code> 800ms / <code>fast</code> 400ms), <code>pulse_ticker_speed</code> (<code>slow</code> 25px/s / <code>normal</code> 45px/s / <code>fast</code> 70px/s), <code>pulse_mobile_layout</code> (<code>adaptive</code> | <code>compact</code> | <code>card</code>), <code>pulse_mobile_autoplay</code>, <code>pulse_sticky</code>, <code>pulse_dismissible</code> (per-store session key <code>wmd.pulse.v2.dismissed.&lt;storeId&gt;</code>), <code>pulse_visibility</code> (<code>all</code> | <code>home</code> | <code>catalog</code> | <code>product</code> | <code>no_cart</code>), <code>pulse_native_mode</code> (<code>native_first</code> | <code>both</code>), <code>pulse_color_mode</code> (<code>theme</code> | <code>custom</code>), <code>pulse_bg_color</code>, <code>pulse_text_color</code> (WCAG 4.5:1 contrast guard).</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- 13. FAQ -->
+        <section id="faq" class="doc-section">
+          <h2>13. Frequently Asked Questions</h2>
+
+          <details class="faq-item">
+            <summary>Why is the floating WhatsApp button hidden after enabling it?</summary>
+            <div class="faq-body">Wamdat checks two things before showing the button: (1) a valid international phone number (such as <code>+9665XXXXXXXX</code>) in Theme Options or your Salla store contacts, and (2) no third-party floating WhatsApp widget already active on the page.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why do product options stay expanded when collapsible options are turned on?</summary>
+            <div class="faq-body">Products with 2 or fewer options always stay expanded so shoppers can pick quickly; collapsing applies automatically to products with 3 or more options.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why does Wamdat Pulse not appear on a page after enabling it?</summary>
+            <div class="faq-body">Check that at least one campaign is enabled within a valid Asia/Riyadh schedule window, that page visibility includes the current page, and—if Salla's native announcement bar is active on that page—switch coexistence mode to show both bars.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do the product page helpers change pricing, stock, or checkout behavior?</summary>
+            <div class="faq-body">No. Smart Variant Advisor, My Device Checker, Bento Spec Highlights, and In The Box Checklist are strictly informational and never modify prices, inventory, or cart state.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why does store info below the header not appear when enabled?</summary>
+            <div class="faq-body">The store-info strip applies to the Lite header layout only. Also verify whether the "homepage only" toggle is enabled if you are viewing an inner page.</div>
+          </details>
+        </section>
+
+        <!-- 14. TROUBLESHOOTING -->
+        <section id="troubleshooting" class="doc-section">
+          <h2>14. Troubleshooting</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Symptom</th><th>Likely Cause</th><th>Recommended Fix</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Brands block does not appear on homepage</td><td>No brands are selected inside the block.</td><td>Edit the Brands component in the homepage builder and pick at least one brand.</td></tr>
+                <tr><td>Special Offer + Products shows a regular grid without the spotlight card</td><td>No main discounted product is selected.</td><td>Choose an active discounted product in the main product field and add a section title.</td></tr>
+                <tr><td>Scheduled Pulse campaign does not activate</td><td>Invalid date format or end time earlier than start time.</td><td>Use <code>YYYY-MM-DD HH:MM</code> in Asia/Riyadh time and ensure End is later than Start.</td></tr>
+                <tr><td>External link in Wamdat Pulse does not open</td><td>Link uses <code>http://</code> or is incomplete.</td><td>Enter a complete <code>https://</code> destination URL.</td></tr>
+                <tr><td>Uneven product card heights in catalog rows</td><td>Mixed product photo aspect ratios with Auto framing.</td><td>Switch the product card image setting to Square (1:1) or Landscape (4:3).</td></tr>
+                <tr><td>Dismissed Pulse bar stays hidden while previewing</td><td>Dismissal is remembered for the current browser tab session.</td><td>Open a new tab, or update the campaign text or schedule to re-surface it.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 15. KNOWN LIMITATIONS -->
+        <section id="platform-limitations" class="doc-section">
+          <h2>15. Known Limitations</h2>
+          <ul>
+            <li><strong>Hosted Storefront Services:</strong> Checkout progression, currency switching, and authenticated wishlist syncing depend on Salla's hosted storefront environment on your live store domain.</li>
+            <li><strong>Mixed Product Photo Dimensions:</strong> Because uploaded catalog imagery can vary in aspect ratio, the product gallery reserves a consistent 4:3 stage with full-image fitting by default to prevent layout shifts.</li>
+            <li><strong>Platform-Provided Widgets:</strong> Core commerce controls (such as Add to Cart buttons, filters, and reviews) are powered by Salla's platform components.</li>
+            <li><strong>Scoped Options:</strong> Header store details apply only to the Lite header layout, and products with 2 or fewer options remain expanded even when collapsible options are enabled.</li>
+            <li><strong>Verification Scope:</strong> Features documented here have been tested in preview and staging environments; merchants should review their live store content and settings after activation prior to launching customer campaigns.</li>
+          </ul>
+        </section>
+
+        <!-- 16. SUPPORT -->
+        <section id="support" class="doc-section">
+          <h2>16. Support &amp; Contact</h2>
+          <p>The <strong>Wamdat</strong> theme is published and supported by <strong>AccountTechs Fusion Limited</strong>. For merchant inquiries or setup assistance on Salla, contact us via:</p>
+          <ul>
+            <li><strong>Publisher:</strong> AccountTechs Fusion Limited</li>
+            <li><strong>Website:</strong> <a href="https://actechsit.com/" target="_blank" rel="noopener noreferrer">https://actechsit.com/</a></li>
+            <li><strong>Support Email:</strong> <a href="mailto:info@actechsit.com">info@actechsit.com</a></li>
+          </ul>
+          <div class="callout callout-tip">
+            <strong>Helping us assist you faster</strong>
+            Include your store URL, device and browser, a clear screenshot, and the section or option name from this guide.
+          </div>
+        </section>
+
+        <footer class="docs-footer">
+          <div><strong>Wamdat Theme (ومضات)</strong> — Merchant Guide · Published by <strong>AccountTechs Fusion Limited</strong></div>
+          <div>
+            <a href="https://actechsit.com/" target="_blank" rel="noopener noreferrer">actechsit.com</a>
+            &nbsp;·&nbsp;
+            <a href="mailto:info@actechsit.com">info@actechsit.com</a>
+            &nbsp;·&nbsp;
+            <a href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">الدليل العربي</a>
+          </div>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/docs.js" defer></script>
+</body>
+</html>

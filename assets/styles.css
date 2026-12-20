@@ -933,3 +933,29 @@ details.tech-ref .tech-ref-body {
   .doc-section { padding: 30px 28px; }
   .doc-hero { padding: 36px 34px; }
 }
+
+/* Keep wide specification tables and product grids visible at every width. */
+.component-media img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.component-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 6px;
+}
+.component-nav a {
+  padding: 9px 12px;
+  background: var(--wmd-surface-alt);
+  border: 1px solid var(--wmd-line);
+  border-radius: 8px;
+  font-size: 14px;
+}
+.component-card:target, #catalog-compare:target { outline: 2px solid #087a99; outline-offset: 3px; }
+.doc-hero small { display: block; color: #dceef7; margin-bottom: 8px; }
+@media (max-width: 600px) {
+  .hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .hero-pill { padding: 5px; font-size: 12px; text-align: center; align-content: center; }
+  .brand-sub { display: none; }
+  .component-body { padding: 14px; }
+}
+.toc-nav.is-filtered .toc-group-label { display: none; }
+.component-media a { display: block; cursor: zoom-in; }
+.component-media a:focus-visible { outline: 3px solid var(--wmd-ocean-blue); }

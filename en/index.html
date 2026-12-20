@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
+  <meta name="theme-revision" content="be51243e1f6b84799098d146a1a65f7df814717e" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Wamdat Theme Merchant Guide | AccountTechs Fusion Limited</title>
@@ -45,7 +46,7 @@
         <button id="sidebar-close" class="sidebar-close" type="button" aria-label="Close navigation">×</button>
       </div>
       <div class="sidebar-search-wrap">
-        <input id="toc-search" class="sidebar-search" type="search" placeholder="Filter sections (e.g. Pulse, WhatsApp, Product)..." aria-label="Filter guide sections" />
+        <input id="toc-search" class="sidebar-search" type="search" placeholder="Search sections and blocks" aria-label="Filter guide sections" />
       </div>
       <nav class="toc-nav" aria-label="Guide sections">
         <div class="toc-group-label">Getting Started</div>
@@ -64,7 +65,7 @@
 
         <div class="toc-group-label">Pages &amp; Components</div>
         <ul class="toc-list">
-          <li class="toc-item"><a class="toc-link" href="#homepage-components" data-keywords="homepage components 11 slider brands blog banners offers">7. Homepage Components (11)</a></li>
+          <li class="toc-item"><a class="toc-link" href="#homepage-components" data-keywords="homepage components 17 slider brands blog banners offers">7. Homepage Components (17)</a></li>
           <li class="toc-item"><a class="toc-link" href="#product-page" data-keywords="product page pdp gallery variant advisor device checker bento box">8. Product Page Features</a></li>
           <li class="toc-item"><a class="toc-link" href="#catalog-filtering" data-keywords="catalog filtering grid list ratio filters">9. Catalog &amp; Filtering</a></li>
         </ul>
@@ -91,10 +92,11 @@
 
         <header class="doc-hero">
           <span class="hero-kicker">Merchant Guide — English (LTR) · Published by AccountTechs Fusion Limited</span>
+          <small>Updated 20 December 2026 · Wamdat <bdi>W4</bdi></small>
           <h1>Wamdat Theme Setup &amp; Customization Guide</h1>
-          <p>A practical store-owner guide to configuring the <strong>Wamdat</strong> theme on Salla—covering all 11 homepage components, optional product-page helpers, mobile navigation and purchase controls, and the built-in <strong>Wamdat Pulse</strong> announcement bar, with no coding required.</p>
+          <p>A practical store-owner guide to configuring the <strong>Wamdat</strong> theme on Salla—covering all 17 homepage components, optional product-page helpers, mobile navigation and purchase controls, and the built-in <strong>Wamdat Pulse</strong> announcement bar, with no coding required.</p>
           <div class="hero-stats">
-            <span class="hero-pill">11 Homepage Components</span>
+            <span class="hero-pill">17 Homepage Components</span>
             <span class="hero-pill">Arabic RTL &amp; English LTR</span>
             <span class="hero-pill">Wamdat Pulse (13 Destinations)</span>
             <span class="hero-pill">4 Product Page Helpers</span>
@@ -113,7 +115,7 @@
 
           <div class="feature-grid">
             <div class="feature-card">
-              <h4>11 Homepage Components</h4>
+              <h4>17 Homepage Components</h4>
               <p>Enhanced hero sliders, text-card sliders, quick links, tabbed product grids, special-offer and featured-product layouts, background sliders, bento banners, brand grids, custom testimonials, and blog sections.</p>
             </div>
             <div class="feature-card">
@@ -140,7 +142,7 @@
             <li>Click <strong>Customize</strong>, then choose your store's primary accent color and font under <strong>Design Options</strong>.</li>
             <li>Open <strong>Theme Options</strong> to pick your preferred header layout (Lite by default, or Default with a top bar) and footer appearance (Dark or Light).</li>
             <li>Choose your default product card orientation (vertical or horizontal) and image ratio to match your catalog photos.</li>
-            <li>Under <strong>Homepage Components</strong>, add and arrange the sections you need from the 11 available blocks and connect them to your products, categories, brands, and blog articles.</li>
+            <li>Under <strong>Homepage Components</strong>, add and arrange the sections you need from the 17 available blocks and connect them to your products, categories, brands, and blog articles.</li>
             <li>Optionally turn on product-page helpers, floating WhatsApp, and Wamdat Pulse, then click <strong>Save</strong> and review your store on desktop and mobile in both Arabic and English.</li>
           </ol>
 
@@ -243,19 +245,39 @@
           </ul>
         </section>
 
-        <!-- 7. ALL 11 HOMEPAGE COMPONENTS -->
+        <!-- 7. ALL 17 HOMEPAGE COMPONENTS -->
         <section id="homepage-components" class="doc-section">
-          <h2>7. All 11 Homepage Components</h2>
-          <p>Wamdat includes <strong>11 addable homepage blocks</strong> that you can arrange in any order from Salla's homepage builder. Each card below explains what the component shows and which options you can customize:</p>
+          <h2>7. All 17 Homepage Components</h2>
+          <p>Wamdat includes <strong>17 addable homepage blocks</strong> that you can arrange in any order from Salla's homepage builder. Each card below explains what the component shows and which options you can customize:</p>
 
+          <nav class="component-nav" aria-label="Jump to a component"><a href="#comp-enhanced-slider">1. Enhanced Animated Images</a>
+            <a href="#comp-photos-slider-with-text">2. Animated Images with Text</a>
+            <a href="#comp-main-links">3. Quick Links</a>
+            <a href="#comp-featured-products">4. Featured Products</a>
+            <a href="#comp-featured-products-special-offer">5. Special Offer + Products</a>
+            <a href="#comp-featured-products-special-product">6. Featured Product + Products</a>
+            <a href="#comp-slider-products-with-header">7. Animated Products with a Background</a>
+            <a href="#comp-enhanced-square-banners">8. Enhanced Square Images</a>
+            <a href="#comp-brands">9. Brands</a>
+            <a href="#comp-custom-testimonials">10. Custom Testimonials</a>
+            <a href="#comp-blog">11. Blog</a>
+            <a href="#comp-tech-compare">12. Technical specification comparison</a>
+            <a href="#comp-tech-spotlight">13. Technical product spotlight</a>
+            <a href="#comp-device-ecosystem">14. Device and accessory ecosystem</a>
+            <a href="#comp-tech-launches">15. New releases hub</a>
+            <a href="#comp-tech-deals">16. Tech deals arena</a>
+            <a href="#comp-shop-by-purpose">17. Shop by purpose</a></nav>
+          <p>Select any component image to open it at full size in a new tab.</p>
           <div class="component-list">
             <!-- 1 -->
             <article class="component-card" id="comp-enhanced-slider">
               <div class="component-media">
+                <a href="../assets/components/wamdat-enhanced-slider.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-enhanced-slider.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-enhanced-slider.jpg" alt="Enhanced Animated Images component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>1. Enhanced Animated Images</h3></div>
@@ -270,10 +292,12 @@
             <!-- 2 -->
             <article class="component-card" id="comp-photos-slider-with-text">
               <div class="component-media">
+                <a href="../assets/components/wamdat-photos-slider-with-text.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-photos-slider-with-text.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-photos-slider-with-text.jpg" alt="Animated Images with Text component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>2. Animated Images with Text</h3></div>
@@ -287,10 +311,12 @@
             <!-- 3 -->
             <article class="component-card" id="comp-main-links">
               <div class="component-media">
+                <a href="../assets/components/wamdat-main-links.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-main-links.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-main-links.jpg" alt="Quick Links component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>3. Quick Links</h3></div>
@@ -304,10 +330,12 @@
             <!-- 4 -->
             <article class="component-card" id="comp-featured-products">
               <div class="component-media">
+                <a href="../assets/components/wamdat-featured-products.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-featured-products.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-featured-products.jpg" alt="Featured Products component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>4. Featured Products</h3></div>
@@ -321,10 +349,12 @@
             <!-- 5 -->
             <article class="component-card" id="comp-featured-products-special-offer">
               <div class="component-media">
+                <a href="../assets/components/wamdat-featured-products-special-offer.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-featured-products-special-offer.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-featured-products-special-offer.jpg" alt="Special Offer card showing demo product 921015748 with an illustrative 20 percent discount." width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>5. Special Offer + Products</h3></div>
@@ -338,10 +368,12 @@
             <!-- 6 -->
             <article class="component-card" id="comp-featured-products-special-product">
               <div class="component-media">
+                <a href="../assets/components/wamdat-featured-products-special-product.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-featured-products-special-product.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-featured-products-special-product.jpg" alt="Featured Product plus Products component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>6. Featured Product + Products</h3></div>
@@ -355,10 +387,12 @@
             <!-- 7 -->
             <article class="component-card" id="comp-slider-products-with-header">
               <div class="component-media">
+                <a href="../assets/components/wamdat-slider-products-with-header.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-slider-products-with-header.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-slider-products-with-header.jpg" alt="Localized Slider Products with Header capture showing the current heading, description and View all action." width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>7. Animated Products with a Background</h3></div>
@@ -372,10 +406,12 @@
             <!-- 8 -->
             <article class="component-card" id="comp-enhanced-square-banners">
               <div class="component-media">
+                <a href="../assets/components/wamdat-enhanced-square-banners.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-enhanced-square-banners.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-enhanced-square-banners.jpg" alt="Enhanced Square Banners component preview" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>8. Enhanced Square Images</h3></div>
@@ -388,7 +424,9 @@
 
             <!-- 9 -->
             <article class="component-card" id="comp-brands">
-              <div class="component-media"><picture><source srcset="../assets/components/wamdat-brands.webp" type="image/webp" /><img src="../assets/components/wamdat-brands.jpg" alt="Eight publisher-owned brand logos enlarged on a clean contact sheet; no storefront controls simulated." width="960" height="600" loading="lazy" /></picture></div>
+              <div class="component-media"><a href="../assets/components/wamdat-brands.jpg" target="_blank" rel="noopener">
+                <picture><source srcset="../assets/components/wamdat-brands.webp" type="image/webp" /><img src="../assets/components/wamdat-brands.jpg" alt="Eight publisher-owned brand logos enlarged on a clean contact sheet; no storefront controls simulated." width="960" height="600" loading="lazy" /></picture>
+                </a></div>
               <div class="component-body">
                 <div class="component-head"><h3>9. Brands</h3></div>
                 <p>Adaptive brand grid that renders five equal columns for up to 5 brands and automatically switches to a 4-column featured grid with tall accent cards when more than 5 brands are selected.</p><p><em>Eight original publisher-owned SVG-derived brand marks are framed and enlarged for readability. Arabic names are part of the source marks; no storefront UI is fabricated.</em></p>
@@ -401,10 +439,12 @@
             <!-- 10 -->
             <article class="component-card" id="comp-custom-testimonials">
               <div class="component-media">
+                <a href="../assets/components/wamdat-custom-testimonials.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-custom-testimonials.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-custom-testimonials.jpg" alt="Illustrative preview of Custom Testimonials component" width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>10. Custom Testimonials</h3></div>
@@ -418,10 +458,12 @@
             <!-- 11 -->
             <article class="component-card" id="comp-blog">
               <div class="component-media">
+                <a href="../assets/components/wamdat-blog.jpg" target="_blank" rel="noopener">
                 <picture>
                   <source srcset="../assets/components/wamdat-blog.webp" type="image/webp" />
                   <img src="../assets/components/wamdat-blog.jpg" alt="Genuine clean local-preview capture of the Blog component with configured demo article covers." width="960" height="600" loading="lazy" />
                 </picture>
+                </a>
               </div>
               <div class="component-body">
                 <div class="component-head"><h3>11. Blog</h3></div>
@@ -429,6 +471,90 @@
                 <ul class="component-fields">
                   <li><strong>Merchant options:</strong> Heading, optional subtitle, section background color, and selected blog posts.</li>
                 </ul>
+              </div>
+            </article>
+            <article class="component-card" id="comp-tech-compare">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-tech-compare.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-tech-compare.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-tech-compare.jpg" alt="Technical specification comparison" width="1280" height="404" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>12. Technical specification comparison</h3></div>
+                <p>Compare two or three devices. Enter the first two names, add a third if needed and optionally link each device to its product page.</p><p>Add up to 12 rows. Give each row a label and use the same unit across devices. For example, compare refresh rates of 60 Hz and 120 Hz. Update these values manually when models change.</p>
+              </div>
+            </article>
+            <article class="component-card" id="comp-tech-spotlight">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-tech-spotlight.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-tech-spotlight.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-tech-spotlight.jpg" alt="Technical product spotlight" width="1280" height="449" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>13. Technical product spotlight</h3></div>
+                <p>Enter the device name. Add an image and a product link so shoppers can check the exact model.</p><p>Add up to 8 label and value pairs. For a laptop, start with processor, memory and weight. Verify each value against the linked configuration.</p>
+              </div>
+            </article>
+            <article class="component-card" id="comp-device-ecosystem">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-device-ecosystem.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-device-ecosystem.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-device-ecosystem.jpg" alt="Device and accessory ecosystem" width="1280" height="672" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>14. Device and accessory ecosystem</h3></div>
+                <p>Name the main device, optionally link it and add up to 8 accessories. Give each accessory a name and a compatibility note. Images and links are optional.</p><p>Specify the model or port. If a case fits only the Pro model, state that next to the item. Verify fit with the manufacturer before saving.</p>
+              </div>
+            </article>
+            <article class="component-card" id="comp-tech-launches">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-tech-launches.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-tech-launches.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-tech-launches.jpg" alt="New releases hub" width="1280" height="604" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>15. New releases hub</h3></div>
+                <p>Add up to 4 launches. Name each release and optionally include an image, headline, description and link. The date is display text, so update it manually. Put one fact per line. The first 4 lines appear.</p><p>Pair the announcement with recent products, a category or up to 8 handpicked products. For a phone teaser, select no products and check the date and link in preview.</p>
+              </div>
+            </article>
+            <article class="component-card" id="comp-tech-deals">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-tech-deals.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-tech-deals.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-tech-deals.jpg" alt="Tech deals arena" width="1280" height="726" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>16. Tech deals arena</h3></div>
+                <p>Create 1–4 named groups. For each, use store discounts, a category, a tag or up to 12 handpicked products.</p><p>For in-stock headphone deals, select the headphones category and enable both the discounted-only and hide-unavailable filters. Discounts come from Salla sale prices. Check the results again when the sale ends.</p>
+              </div>
+            </article>
+            <article class="component-card" id="comp-shop-by-purpose">
+              <div class="component-media">
+                <a href="../assets/components/wamdat-shop-by-purpose.jpg" target="_blank" rel="noopener">
+                <picture>
+                  <source srcset="../assets/components/wamdat-shop-by-purpose.webp" type="image/webp" />
+                  <img src="../assets/components/wamdat-shop-by-purpose.jpg" alt="Shop by purpose" width="1280" height="808" loading="lazy" />
+                </picture>
+                </a>
+              </div>
+              <div class="component-body">
+                <div class="component-head"><h3>17. Shop by purpose</h3></div>
+                <p>Create 1–8 named shopping paths such as study, gaming and remote work. Choose a category, a tag or up to 12 handpicked products per path.</p><p>Optionally add an image, description and link. Try a lightweight laptop and headset for study, then switch between paths to check that each selection fits its audience.</p>
               </div>
             </article>
           </div>
@@ -453,6 +579,12 @@
                     <tr><td>9</td><td>Brands</td><td><code>home.brands</code></td><td><code>25f6cf26-a53f-4954-9b32-739b311b32c7</code></td></tr>
                     <tr><td>10</td><td>Custom Testimonials</td><td><code>home.custom-testimonials</code></td><td><code>541cc423-90c7-4230-8a33-a0342cfde4ad</code></td></tr>
                     <tr><td>11</td><td>Blog</td><td><code>home.blog</code></td><td><code>f3372a16-2ec0-4345-b03f-867f443f628e</code></td></tr>
+                    <tr><td>12</td><td>Technical specification comparison</td><td><code>home.tech-compare</code></td><td><code>e4fdb0b0-2f99-4e55-9b2d-385970fdaaa1</code></td></tr>
+                    <tr><td>13</td><td>Technical product spotlight</td><td><code>home.tech-spotlight</code></td><td><code>e4fdb0b0-2f99-4e55-9b2d-385970fdaaa2</code></td></tr>
+                    <tr><td>14</td><td>Device and accessory ecosystem</td><td><code>home.device-ecosystem</code></td><td><code>e4fdb0b0-2f99-4e55-9b2d-385970fdaaa3</code></td></tr>
+                    <tr><td>15</td><td>New releases hub</td><td><code>home.tech-launches</code></td><td><code>d62e8096-aea9-4b7b-aa83-b1a38340a574</code></td></tr>
+                    <tr><td>16</td><td>Tech deals arena</td><td><code>home.tech-deals</code></td><td><code>e08ef517-9cff-4ef3-a9a3-aa71d77fdd00</code></td></tr>
+                    <tr><td>17</td><td>Shop by purpose</td><td><code>home.shop-by-purpose</code></td><td><code>a0d328de-6cdd-49d4-947b-e5a47110be7f</code></td></tr>
                   </tbody>
                 </table>
               </div>
@@ -486,7 +618,7 @@
 
           <h3>4. In The Box Checklist</h3>
           <p>Lists confirmed package contents from custom product fields. When item-specific fields are not set, you can optionally enable <strong>Category Guidance Templates</strong> (for phones/tablets, laptops, or accessories), which appear under a clearly labeled "Typical Box Contents" heading with a disclaimer advising shoppers to check the product description.</p>
-          <figure class="doc-figure doc-figure-mobile"><img src="../assets/screenshots/pdp-in-the-box-en.jpg" alt="Wamdat In The Box Checklist on demo laptop product 1483260139" width="598" height="183" loading="lazy" /><figcaption>Genuine Wamdat checklist root with four rendered contents items.</figcaption></figure>
+          <p><strong>Example</strong> &mdash; For a laptop, confirm the laptop, charger, USB-C cable and guide against the actual package before marking them as included.</p>
 
           <div class="code-block">
             <div class="code-head">
@@ -519,6 +651,10 @@
             <li><strong>Native Salla Filters &amp; Sorting:</strong> Displays Salla's filter panel automatically whenever store filters are enabled, alongside sorting and breadcrumbs.</li>
             <li><strong>Cart Feedback &amp; Restock Alerts:</strong> Supports add-to-cart confirmation toasts and "Notify me when available" buttons on out-of-stock cards.</li>
           </ul>
+          <h3 id="catalog-compare">Compare products in the catalog</h3>
+          <p>Enable catalog comparison in Theme Options and save. It is off by default. Shoppers can select up to 3 products from product cards or product pages. Selections stay in their browser.</p><p>Preview two phones side by side and check price, availability and specifications. Enter details such as memory as structured product data with consistent units. Description text alone is insufficient.</p>
+          <p><a href="#comp-tech-compare">For a fixed table with values you enter yourself, use the homepage comparison block.</a></p>
+          <details class="tech-ref"><summary>Setting key</summary><code>enable_catalog_compare</code></details>
         </section>
 
         <!-- 10. FLOATING CONTROLS -->
@@ -645,6 +781,7 @@ End:   2026-12-15</code></pre>
         <section id="faq" class="doc-section">
           <h2>13. Frequently Asked Questions</h2>
 
+          <details class="faq-item"><summary>Do I need a homepage table to enable product comparison?</summary><div class="faq-body">No. The homepage table is independent. For shopper-selected items, enable <a href="#catalog-compare">Compare products in the catalog</a>.</div></details>
           <details class="faq-item">
             <summary>Why is the floating WhatsApp button hidden after enabling it?</summary>
             <div class="faq-body">Wamdat checks two things before showing the button: (1) a valid international phone number (such as <code>+9665XXXXXXXX</code>) in Theme Options or your Salla store contacts, and (2) no third-party floating WhatsApp widget already active on the page.</div>
@@ -680,6 +817,8 @@ End:   2026-12-15</code></pre>
                 <tr><th>Symptom</th><th>Likely Cause</th><th>Recommended Fix</th></tr>
               </thead>
               <tbody>
+                <tr><td>Missing comparison value</td><td>The detail exists only in prose</td><td>Enter structured specifications for the products and compare again.</td></tr>
+                <tr><td>Empty deals group</td><td>No products match the filters</td><td>Check the source, sale prices and availability. Test each filter separately.</td></tr>
                 <tr><td>Brands block does not appear on homepage</td><td>No brands are selected inside the block.</td><td>Edit the Brands component in the homepage builder and pick at least one brand.</td></tr>
                 <tr><td>Special Offer + Products shows a regular grid without the spotlight card</td><td>No main discounted product is selected.</td><td>Choose an active discounted product in the main product field and add a section title.</td></tr>
                 <tr><td>Scheduled Pulse campaign does not activate</td><td>Invalid date format or end time earlier than start time.</td><td>Use <code>YYYY-MM-DD HH:MM</code> in Asia/Riyadh time and ensure End is later than Start.</td></tr>

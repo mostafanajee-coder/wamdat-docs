@@ -236,18 +236,59 @@
     });
   }
 
-  // Filter TOC sections
-  if (searchInput) {
+  // Index the actual guide headings so new components are searchable.
+  function normalizeSearch(value) {
+    return value.toLowerCase().normalize('NFKD')
+      .replace(/[ً-ٰٟـ]/g, '').replace(/[أإآ]/g, 'ا').trim();
+  }
+
+  if (searchInput && sidebar) {
+    var results = document.createElement('ul');
+    results.className = 'toc-list component-results';
+    var nav = sidebar.querySelector('.toc-nav');
+    nav.prepend(results);
+    var targets = Array.from(document.querySelectorAll('.component-card, #catalog-compare'));
+    var entries = targets.map(function (target) {
+      var heading = target.querySelector('h3') || target;
+      var aliases = {
+        'comp-tech-compare': 'compare comparison مقارنة المواصفات',
+        'catalog-compare': 'compare comparison مقارنة المنتجات enable_catalog_compare',
+        'comp-tech-deals': 'عروض تخفيضات deals',
+        'comp-tech-launches': 'إصدارات إطلاق launches',
+        'comp-shop-by-purpose': 'تسوق حسب الاستخدام purpose'
+      };
+      return { id: target.id, title: heading.textContent,
+        text: normalizeSearch(heading.textContent + ' ' + target.id.replace(/-/g, ' ') + ' ' + (aliases[target.id] || '')) };
+    });
+    results.addEventListener('click', function (event) {
+      if (event.target.closest('a') && drawerOpen) setDrawerOpen(false, { restoreFocus: false });
+    });
     searchInput.addEventListener('input', function () {
-      var q = searchInput.value.trim().toLowerCase();
+      var q = normalizeSearch(searchInput.value);
+      results.replaceChildren();
+      nav.scrollTop = 0;
+      nav.classList.toggle('is-filtered', Boolean(q));
+      var count = 0;
+      if (q) entries.forEach(function (entry) {
+        if (!entry.text.includes(q)) return;
+        var item = document.createElement('li');
+        var link = document.createElement('a');
+        link.className = 'toc-link';
+        link.href = '#' + entry.id;
+        link.textContent = entry.title;
+        item.appendChild(link);
+        results.appendChild(item);
+        count++;
+      });
       tocLinks.forEach(function (link) {
         var li = link.closest('.toc-item');
         if (!li) return;
-        var text = (link.textContent || '').toLowerCase();
-        var keywords = (link.getAttribute('data-keywords') || '').toLowerCase();
-        var match = !q || text.indexOf(q) !== -1 || keywords.indexOf(q) !== -1;
+        var match = normalizeSearch(link.textContent + ' ' + link.dataset.keywords).includes(q);
         li.classList.toggle('is-hidden', !match);
+        if (match) count++;
       });
+      if (!count) results.textContent = lang === 'ar' ? 'لا توجد نتائج' : 'No results';
+      announce((lang === 'ar' ? 'عدد النتائج ' : 'Results ') + count);
     });
   }
 

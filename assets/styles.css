@@ -966,7 +966,6 @@ details.tech-ref .tech-ref-body {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 560px;
   object-fit: contain;
 }
 .preview-links {
@@ -988,7 +987,6 @@ details.tech-ref .tech-ref-body {
   margin-top: 12px;
 }
 .preview-gallery-grid .doc-figure { margin: 0; }
-.preview-figure img { max-height: 480px; }
 .preview-note {
   padding: 12px 14px;
   border-inline-start: 3px solid var(--wmd-ocean-blue);

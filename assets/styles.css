@@ -702,8 +702,8 @@ tbody tr:hover { background: #f9fcfe; }
   object-fit: cover;
 }
 .component-media-full img { /* wide captures: show the whole component */
-  object-fit: contain;
-  background: #fff;
+  height: auto;
+  aspect-ratio: auto;
 }
 .component-body {
   padding: 18px 18px 20px;

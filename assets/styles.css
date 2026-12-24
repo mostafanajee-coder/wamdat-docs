@@ -933,3 +933,63 @@ details.tech-ref .tech-ref-body {
   .doc-section { padding: 30px 28px; }
   .doc-hero { padding: 36px 34px; }
 }
+
+/* Keep wide specification tables and product grids visible at every width. */
+.component-media img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.component-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 6px;
+}
+.component-nav a {
+  padding: 9px 12px;
+  background: var(--wmd-surface-alt);
+  border: 1px solid var(--wmd-line);
+  border-radius: 8px;
+  font-size: 14px;
+}
+.component-card:target, #catalog-compare:target { outline: 2px solid #087a99; outline-offset: 3px; }
+.doc-hero small { display: block; color: #dceef7; margin-bottom: 8px; }
+@media (max-width: 600px) {
+  .hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .hero-pill { padding: 5px; font-size: 12px; text-align: center; align-content: center; }
+  .brand-sub { display: none; }
+  .component-body { padding: 14px; }
+}
+.toc-nav.is-filtered .toc-group-label { display: none; }
+.component-media a { display: block; cursor: zoom-in; }
+.component-media a:focus-visible { outline: 3px solid var(--wmd-ocean-blue); }
+
+/* Local storefront captures keep their original proportions. */
+.component-media picture, .preview-figure picture { display: block; }
+.component-media img, .preview-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.preview-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--wmd-ink-muted);
+}
+.preview-links a { text-decoration: underline; text-underline-offset: 3px; }
+.preview-gallery { margin: 16px 0; padding: 12px; border: 1px solid var(--wmd-line); border-radius: 10px; }
+.preview-gallery summary { cursor: pointer; font-weight: 600; }
+.preview-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.preview-gallery-grid .doc-figure { margin: 0; }
+.preview-note {
+  padding: 12px 14px;
+  border-inline-start: 3px solid var(--wmd-ocean-blue);
+  background: var(--wmd-surface-alt);
+  border-radius: 6px;
+}
